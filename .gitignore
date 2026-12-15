@@ -1,0 +1,47 @@
+# NIJOUSH .gitignore
+# Exclude raw downloaded datasets and large generated SQLite databases (>25 MB)
+data/raw/
+**/indian_medicine_data.csv
+*.db
+data/nijoush_india_drugs.db
+
+# Explicitly keep compact offline demo database (<5 MB)
+!data/curated/demo_subset.db
+!android/app/src/main/assets/demo_subset.db
+
+# Model weights must never be committed or bundled in APK assets
+*.litertlm
+*.tflite
+*.task
+*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment / Secrets
+.env
+.env.local
+*.pem
+*.key
+*service-account*.json
+
+# Android / Gradle build outputs
+android/.gradle/
+android/build/
+android/**/build/
+android/.idea/
+android/*.iml
+android/local.properties
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
