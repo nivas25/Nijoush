@@ -1,0 +1,603 @@
+{
+  "schema_version": "1.0.0",
+  "db_version": "demo-2026.12.15",
+  "patient_context": {
+    "patient_alias": "Bed-14 / Male 68y",
+    "age_years": 68,
+    "sex": "M",
+    "allergies": [
+      "penicillin"
+    ],
+    "conditions": [
+      "hypertension",
+      "type_2_diabetes",
+      "hypothyroidism",
+      "ckd_stage_3"
+    ],
+    "egfr_ml_min": 48.0
+  },
+  "resolved_items": [
+    {
+      "item_id": "H1",
+      "bucket": "HOME",
+      "brand_query": "Telma-AM",
+      "matched_brand": "Telma-AM",
+      "db_drug_id": 45,
+      "resolution_method": "EXACT",
+      "salts": [
+        {
+          "salt_name": "Telmisartan",
+          "canonical_salt": "telmisartan",
+          "atc_class": "ARB",
+          "strength_mg": 40.0,
+          "unit": "mg",
+          "display_strength": "40 mg"
+        },
+        {
+          "salt_name": "Amlodipine",
+          "canonical_salt": "amlodipine",
+          "atc_class": "CCB",
+          "strength_mg": 5.0,
+          "unit": "mg",
+          "display_strength": "5 mg"
+        }
+      ],
+      "requires_nurse_confirmation": false,
+      "ocr_confidence": 0.96,
+      "provenance": {
+        "verified": true,
+        "source_type": "SQLITE_DRUG_DB",
+        "source_id": "drugs:45",
+        "evidence_text": "Resolved 'Telma-AM' -> Telma-AM (Telmisartan (40 mg) + Amlodipine (5 mg)) via EXACT [indian_medicine_dataset]."
+      }
+    },
+    {
+      "item_id": "H2",
+      "bucket": "HOME",
+      "brand_query": "Glycomet-GP2",
+      "matched_brand": "Glycomet-GP2",
+      "db_drug_id": 46,
+      "resolution_method": "EXACT",
+      "salts": [
+        {
+          "salt_name": "Glimepiride",
+          "canonical_salt": "glimepiride",
+          "atc_class": "SULFONYLUREA",
+          "strength_mg": 2.0,
+          "unit": "mg",
+          "display_strength": "2 mg"
+        },
+        {
+          "salt_name": "Metformin",
+          "canonical_salt": "metformin",
+          "atc_class": "BIGUANIDE",
+          "strength_mg": 500.0,
+          "unit": "mg",
+          "display_strength": "500 mg"
+        }
+      ],
+      "requires_nurse_confirmation": false,
+      "ocr_confidence": 0.95,
+      "provenance": {
+        "verified": true,
+        "source_type": "SQLITE_DRUG_DB",
+        "source_id": "drugs:46",
+        "evidence_text": "Resolved 'Glycomet-GP2' -> Glycomet-GP2 (Glimepiride (2 mg) + Metformin (500 mg)) via EXACT [indian_medicine_dataset]."
+      }
+    },
+    {
+      "item_id": "H3",
+      "bucket": "HOME",
+      "brand_query": "Thyronorm 50",
+      "matched_brand": "Thyronorm 50",
+      "db_drug_id": 47,
+      "resolution_method": "EXACT",
+      "salts": [
+        {
+          "salt_name": "Levothyroxine",
+          "canonical_salt": "levothyroxine",
+          "atc_class": "THYROID_HORMONE",
+          "strength_mg": 0.05,
+          "unit": "mcg",
+          "display_strength": "50 mcg"
+        }
+      ],
+      "requires_nurse_confirmation": false,
+      "ocr_confidence": 0.94,
+      "provenance": {
+        "verified": true,
+        "source_type": "SQLITE_DRUG_DB",
+        "source_id": "drugs:47",
+        "evidence_text": "Resolved 'Thyronorm 50' -> Thyronorm 50 (Levothyroxine (50 mcg)) via EXACT [indian_medicine_dataset]."
+      }
+    },
+    {
+      "item_id": "H4",
+      "bucket": "HOME",
+      "brand_query": "Ecosprin 75",
+      "matched_brand": "Ecosprin 75",
+      "db_drug_id": 48,
+      "resolution_method": "EXACT",
+      "salts": [
+        {
+          "salt_name": "Aspirin",
+          "canonical_salt": "aspirin",
+          "atc_class": "ANTIPLATELET",
+          "strength_mg": 75.0,
+          "unit": "mg",
+          "display_strength": "75 mg"
+        }
+      ],
+      "requires_nurse_confirmation": false,
+      "ocr_confidence": 0.97,
+      "provenance": {
+        "verified": true,
+        "source_type": "SQLITE_DRUG_DB",
+        "source_id": "drugs:48",
+        "evidence_text": "Resolved 'Ecosprin 75' -> Ecosprin 75 (Aspirin (75 mg)) via EXACT [indian_medicine_dataset]."
+      }
+    },
+    {
+      "item_id": "H5",
+      "bucket": "HOME",
+      "brand_query": "Pan-D",
+      "matched_brand": "Pan-D",
+      "db_drug_id": 49,
+      "resolution_method": "EXACT",
+      "salts": [
+        {
+          "salt_name": "Pantoprazole",
+          "canonical_salt": "pantoprazole",
+          "atc_class": "PPI",
+          "strength_mg": 40.0,
+          "unit": "mg",
+          "display_strength": "40 mg"
+        },
+        {
+          "salt_name": "Domperidone",
+          "canonical_salt": "domperidone",
+          "atc_class": "PROKINETIC",
+          "strength_mg": 30.0,
+          "unit": "mg",
+          "display_strength": "30 mg"
+        }
+      ],
+      "requires_nurse_confirmation": false,
+      "ocr_confidence": 0.95,
+      "provenance": {
+        "verified": true,
+        "source_type": "SQLITE_DRUG_DB",
+        "source_id": "drugs:49",
+        "evidence_text": "Resolved 'Pan-D' -> Pan-D (Pantoprazole (40 mg) + Domperidone (30 mg)) via EXACT [indian_medicine_dataset]."
+      }
+    },
+    {
+      "item_id": "V1",
+      "bucket": "VOICE",
+      "brand_query": "Combiflam",
+      "matched_brand": "Combiflam",
+      "db_drug_id": 50,
+      "resolution_method": "EXACT",
+      "salts": [
+        {
+          "salt_name": "Ibuprofen",
+          "canonical_salt": "ibuprofen",
+          "atc_class": "NSAID",
+          "strength_mg": 400.0,
+          "unit": "mg",
+          "display_strength": "400 mg"
+        },
+        {
+          "salt_name": "Paracetamol",
+          "canonical_salt": "paracetamol",
+          "atc_class": "ANALGESIC_ANTIPYRETIC",
+          "strength_mg": 325.0,
+          "unit": "mg",
+          "display_strength": "325 mg"
+        }
+      ],
+      "requires_nurse_confirmation": false,
+      "ocr_confidence": 0.95,
+      "provenance": {
+        "verified": true,
+        "source_type": "SQLITE_DRUG_DB",
+        "source_id": "drugs:50",
+        "evidence_text": "Resolved 'Combiflam' -> Combiflam (Ibuprofen (400 mg) + Paracetamol (325 mg)) via EXACT [indian_medicine_dataset]."
+      }
+    },
+    {
+      "item_id": "D1",
+      "bucket": "DISCHARGE",
+      "brand_query": "Augmentin 625",
+      "matched_brand": "Augmentin 625",
+      "db_drug_id": 51,
+      "resolution_method": "EXACT",
+      "salts": [
+        {
+          "salt_name": "Amoxicillin",
+          "canonical_salt": "amoxicillin",
+          "atc_class": "PENICILLIN",
+          "strength_mg": 500.0,
+          "unit": "mg",
+          "display_strength": "500 mg"
+        },
+        {
+          "salt_name": "Clavulanic Acid",
+          "canonical_salt": "clavulanic acid",
+          "atc_class": "BETA_LACTAMASE_INHIBITOR",
+          "strength_mg": 125.0,
+          "unit": "mg",
+          "display_strength": "125 mg"
+        }
+      ],
+      "requires_nurse_confirmation": false,
+      "ocr_confidence": 0.93,
+      "provenance": {
+        "verified": true,
+        "source_type": "SQLITE_DRUG_DB",
+        "source_id": "drugs:51",
+        "evidence_text": "Resolved 'Augmentin 625' -> Augmentin 625 (Amoxicillin (500 mg) + Clavulanic Acid (125 mg)) via EXACT [indian_medicine_dataset]."
+      }
+    },
+    {
+      "item_id": "D2",
+      "bucket": "DISCHARGE",
+      "brand_query": "Tazloc-40",
+      "matched_brand": "Tazloc-40",
+      "db_drug_id": 52,
+      "resolution_method": "EXACT",
+      "salts": [
+        {
+          "salt_name": "Telmisartan",
+          "canonical_salt": "telmisartan",
+          "atc_class": "ARB",
+          "strength_mg": 40.0,
+          "unit": "mg",
+          "display_strength": "40 mg"
+        }
+      ],
+      "requires_nurse_confirmation": false,
+      "ocr_confidence": 0.94,
+      "provenance": {
+        "verified": true,
+        "source_type": "SQLITE_DRUG_DB",
+        "source_id": "drugs:52",
+        "evidence_text": "Resolved 'Tazloc-40' -> Tazloc-40 (Telmisartan (40 mg)) via EXACT [indian_medicine_dataset]."
+      }
+    },
+    {
+      "item_id": "D3",
+      "bucket": "DISCHARGE",
+      "brand_query": "Amlong-5",
+      "matched_brand": "Amlong-5",
+      "db_drug_id": 53,
+      "resolution_method": "EXACT",
+      "salts": [
+        {
+          "salt_name": "Amlodipine",
+          "canonical_salt": "amlodipine",
+          "atc_class": "CCB",
+          "strength_mg": 5.0,
+          "unit": "mg",
+          "display_strength": "5 mg"
+        }
+      ],
+      "requires_nurse_confirmation": false,
+      "ocr_confidence": 0.95,
+      "provenance": {
+        "verified": true,
+        "source_type": "SQLITE_DRUG_DB",
+        "source_id": "drugs:53",
+        "evidence_text": "Resolved 'Amlong-5' -> Amlong-5 (Amlodipine (5 mg)) via EXACT [indian_medicine_dataset]."
+      }
+    },
+    {
+      "item_id": "D4",
+      "bucket": "DISCHARGE",
+      "brand_query": "Glycomet-GP2",
+      "matched_brand": "Glycomet-GP2",
+      "db_drug_id": 46,
+      "resolution_method": "EXACT",
+      "salts": [
+        {
+          "salt_name": "Glimepiride",
+          "canonical_salt": "glimepiride",
+          "atc_class": "SULFONYLUREA",
+          "strength_mg": 2.0,
+          "unit": "mg",
+          "display_strength": "2 mg"
+        },
+        {
+          "salt_name": "Metformin",
+          "canonical_salt": "metformin",
+          "atc_class": "BIGUANIDE",
+          "strength_mg": 500.0,
+          "unit": "mg",
+          "display_strength": "500 mg"
+        }
+      ],
+      "requires_nurse_confirmation": false,
+      "ocr_confidence": 0.96,
+      "provenance": {
+        "verified": true,
+        "source_type": "SQLITE_DRUG_DB",
+        "source_id": "drugs:46",
+        "evidence_text": "Resolved 'Glycomet-GP2' -> Glycomet-GP2 (Glimepiride (2 mg) + Metformin (500 mg)) via EXACT [indian_medicine_dataset]."
+      }
+    },
+    {
+      "item_id": "D5",
+      "bucket": "DISCHARGE",
+      "brand_query": "Ecosprin 75",
+      "matched_brand": "Ecosprin 75",
+      "db_drug_id": 48,
+      "resolution_method": "EXACT",
+      "salts": [
+        {
+          "salt_name": "Aspirin",
+          "canonical_salt": "aspirin",
+          "atc_class": "ANTIPLATELET",
+          "strength_mg": 75.0,
+          "unit": "mg",
+          "display_strength": "75 mg"
+        }
+      ],
+      "requires_nurse_confirmation": false,
+      "ocr_confidence": 0.97,
+      "provenance": {
+        "verified": true,
+        "source_type": "SQLITE_DRUG_DB",
+        "source_id": "drugs:48",
+        "evidence_text": "Resolved 'Ecosprin 75' -> Ecosprin 75 (Aspirin (75 mg)) via EXACT [indian_medicine_dataset]."
+      }
+    },
+    {
+      "item_id": "D6",
+      "bucket": "DISCHARGE",
+      "brand_query": "Pantocid-D",
+      "matched_brand": "Pantocid-D",
+      "db_drug_id": 54,
+      "resolution_method": "EXACT",
+      "salts": [
+        {
+          "salt_name": "Pantoprazole",
+          "canonical_salt": "pantoprazole",
+          "atc_class": "PPI",
+          "strength_mg": 40.0,
+          "unit": "mg",
+          "display_strength": "40 mg"
+        },
+        {
+          "salt_name": "Domperidone",
+          "canonical_salt": "domperidone",
+          "atc_class": "PROKINETIC",
+          "strength_mg": 30.0,
+          "unit": "mg",
+          "display_strength": "30 mg"
+        }
+      ],
+      "requires_nurse_confirmation": false,
+      "ocr_confidence": 0.94,
+      "provenance": {
+        "verified": true,
+        "source_type": "SQLITE_DRUG_DB",
+        "source_id": "drugs:54",
+        "evidence_text": "Resolved 'Pantocid-D' -> Pantocid-D (Pantoprazole (40 mg) + Domperidone (30 mg)) via EXACT [indian_medicine_dataset]."
+      }
+    }
+  ],
+  "diff_findings": [
+    {
+      "finding_id": "ALG_008",
+      "finding_type": "ALLERGY_CONFLICT",
+      "severity": "CRITICAL",
+      "ui_color_token": "ROSE_CRIMSON",
+      "title": "Allergy conflict: Augmentin 625 vs 'penicillin' allergy",
+      "clinical_detail": "Beta-lactam penicillin antibiotics (e.g., Amoxicillin / Augmentin) can trigger severe IgE-mediated anaphylaxis or hypersensitivity in patients with documented penicillin allergy.",
+      "involved_item_ids": [
+        "D1"
+      ],
+      "involved_salts": [
+        "amoxicillin"
+      ],
+      "recommended_action": "HOLD penicillin-class order immediately; alert prescribing doctor and select non-cross-reactive alternative.",
+      "provenance": {
+        "verified": true,
+        "source_type": "TIER1_RULE",
+        "source_id": "TIER1_PENICILLIN_ALLERGY_CONFLICT",
+        "evidence_text": "DailyMed / FDA Prescribing Information \u2014 Amoxicillin and Clavulanate Potassium (https://dailymed.nlm.nih.gov)"
+      }
+    },
+    {
+      "finding_id": "BSW_001",
+      "finding_type": "BRAND_SWITCH_EQUIVALENCE",
+      "severity": "CRITICAL",
+      "ui_color_token": "MINERAL_AMBER",
+      "title": "Brand switch equivalence: Pan-D -> Pantocid-D",
+      "clinical_detail": "Home brand 'Pan-D' and Discharge brand 'Pantocid-D' contain identical active molecules (Pantoprazole 40 mg, Domperidone 30 mg). Taking both causes silent 2x therapeutic duplication.",
+      "involved_item_ids": [
+        "H5",
+        "D6"
+      ],
+      "involved_salts": [
+        "domperidone",
+        "pantoprazole"
+      ],
+      "recommended_action": "Counsel patient/family to STOP Home 'Pan-D' when starting Discharge 'Pantocid-D'.",
+      "provenance": {
+        "verified": true,
+        "source_type": "DETERMINISTIC_DIFF",
+        "source_id": "RULE_BRAND_SWITCH_1TO1",
+        "evidence_text": "Exact molecular & strength equivalence (Pantoprazole 40 mg, Domperidone 30 mg) between Pan-D and Pantocid-D."
+      }
+    },
+    {
+      "finding_id": "BSW_002",
+      "finding_type": "BRAND_SWITCH_EQUIVALENCE",
+      "severity": "CRITICAL",
+      "ui_color_token": "MINERAL_AMBER",
+      "title": "FDC split equivalence: Telma-AM -> Tazloc-40 + Amlong-5",
+      "clinical_detail": "Home FDC 'Telma-AM' is molecularly identical to Discharge split regimen 'Tazloc-40 + Amlong-5' (Telmisartan 40 mg, Amlodipine 5 mg). Continuing Home 'Telma-AM' alongside Discharge tablets causes silent 2x therapeutic duplication.",
+      "involved_item_ids": [
+        "H1",
+        "D2",
+        "D3"
+      ],
+      "involved_salts": [
+        "amlodipine",
+        "telmisartan"
+      ],
+      "recommended_action": "Instruct patient/nurse to DISCONTINUE Home 'Telma-AM' immediately when administering 'Tazloc-40 + Amlong-5'.",
+      "provenance": {
+        "verified": true,
+        "source_type": "DETERMINISTIC_DIFF",
+        "source_id": "RULE_BRAND_SWITCH_FDC_SPLIT",
+        "evidence_text": "Exact 1-to-2 salt & strength decomposition (Telmisartan 40 mg, Amlodipine 5 mg) between Telma-AM and Tazloc-40 + Amlong-5."
+      }
+    },
+    {
+      "finding_id": "COND_009",
+      "finding_type": "SAFETY_INTERACTION",
+      "severity": "CRITICAL",
+      "ui_color_token": "ROSE_CRIMSON",
+      "title": "Condition/renal risk: Combiflam with ckd",
+      "clinical_detail": "NSAIDs inhibit afferent glomerular prostaglandin-mediated vasodilation, precipitating acute-on-chronic kidney injury, hyperkalemia, and fluid retention in CKD (eGFR < 60 mL/min).",
+      "involved_item_ids": [
+        "V1"
+      ],
+      "involved_salts": [
+        "ibuprofen"
+      ],
+      "recommended_action": "Avoid systemic NSAIDs in CKD patients; consult clinician for renal-safe pain management.",
+      "provenance": {
+        "verified": true,
+        "source_type": "TIER1_RULE",
+        "source_id": "TIER1_CKD_NSAID_NEPHROTOXICITY",
+        "evidence_text": "DailyMed / FDA NSAID Renal Warning & KDIGO CKD Guidance (https://dailymed.nlm.nih.gov)"
+      }
+    },
+    {
+      "finding_id": "INT_007",
+      "finding_type": "SAFETY_INTERACTION",
+      "severity": "CRITICAL",
+      "ui_color_token": "ROSE_CRIMSON",
+      "title": "Clinical interaction (Combiflam + Ecosprin 75)",
+      "clinical_detail": "Concurrent NSAID (e.g., Ibuprofen) and antiplatelet therapy (e.g., Aspirin) significantly elevates upper GI bleeding risk and ibuprofen competitively antagonizes low-dose aspirin cardioprotection.",
+      "involved_item_ids": [
+        "V1",
+        "D5"
+      ],
+      "involved_salts": [
+        "aspirin",
+        "ibuprofen"
+      ],
+      "recommended_action": "Flag to clinician; stop unprescribed OTC NSAID (e.g., Combiflam) and evaluate safer analgesia or gastroprotection.",
+      "provenance": {
+        "verified": true,
+        "source_type": "TIER1_RULE",
+        "source_id": "TIER1_NSAID_ANTIPLATELET_GI_BLEED",
+        "evidence_text": "US FDA Drug Safety Information \u2014 Aspirin & Ibuprofen Concomitant Use (Drugs@FDA) (https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm)"
+      }
+    },
+    {
+      "finding_id": "OMIT_005",
+      "finding_type": "OMITTED",
+      "severity": "MODERATE",
+      "ui_color_token": "MINERAL_AMBER",
+      "title": "Chronic home medication omitted: Thyronorm 50",
+      "clinical_detail": "Home chronic medication 'Thyronorm 50' (Levothyroxine 50 mcg) is missing from the Discharge medication list.",
+      "involved_item_ids": [
+        "H3"
+      ],
+      "involved_salts": [
+        "levothyroxine"
+      ],
+      "recommended_action": "Verify with resident doctor whether 'Thyronorm 50' was intentionally held or unintentionally omitted at discharge.",
+      "provenance": {
+        "verified": true,
+        "source_type": "DETERMINISTIC_DIFF",
+        "source_id": "RULE_OMITTED_HOME_MED",
+        "evidence_text": "HOME salt(s) [Levothyroxine 50 mcg] absent from DISCHARGE bucket."
+      }
+    },
+    {
+      "finding_id": "MAT_003",
+      "finding_type": "MATCHED",
+      "severity": "INFO",
+      "ui_color_token": "OPALESCENT_AQUA",
+      "title": "Matched chronic therapy: Glycomet-GP2",
+      "clinical_detail": "Home 'Glycomet-GP2' is continued unchanged at Discharge as 'Glycomet-GP2' (Glimepiride 2 mg, Metformin 500 mg).",
+      "involved_item_ids": [
+        "H2",
+        "D4"
+      ],
+      "involved_salts": [
+        "glimepiride",
+        "metformin"
+      ],
+      "recommended_action": "Continue as prescribed on discharge summary.",
+      "provenance": {
+        "verified": true,
+        "source_type": "DETERMINISTIC_DIFF",
+        "source_id": "RULE_EXACT_MATCH",
+        "evidence_text": "Identical brand and salt strengths (Glimepiride 2 mg, Metformin 500 mg)."
+      }
+    },
+    {
+      "finding_id": "MAT_004",
+      "finding_type": "MATCHED",
+      "severity": "INFO",
+      "ui_color_token": "OPALESCENT_AQUA",
+      "title": "Matched chronic therapy: Ecosprin 75",
+      "clinical_detail": "Home 'Ecosprin 75' is continued unchanged at Discharge as 'Ecosprin 75' (Aspirin 75 mg).",
+      "involved_item_ids": [
+        "H4",
+        "D5"
+      ],
+      "involved_salts": [
+        "aspirin"
+      ],
+      "recommended_action": "Continue as prescribed on discharge summary.",
+      "provenance": {
+        "verified": true,
+        "source_type": "DETERMINISTIC_DIFF",
+        "source_id": "RULE_EXACT_MATCH",
+        "evidence_text": "Identical brand and salt strengths (Aspirin 75 mg)."
+      }
+    },
+    {
+      "finding_id": "NEW_006",
+      "finding_type": "NEWLY_ADDED",
+      "severity": "INFO",
+      "ui_color_token": "OPALESCENT_AQUA",
+      "title": "Newly added at discharge: Augmentin 625",
+      "clinical_detail": "Discharge medication 'Augmentin 625' (Amoxicillin 500 mg, Clavulanic Acid 125 mg) is newly initiated (not present in Home chronic regimen).",
+      "involved_item_ids": [
+        "D1"
+      ],
+      "involved_salts": [
+        "amoxicillin",
+        "clavulanic acid"
+      ],
+      "recommended_action": "Confirm indication, duration, and check safety/allergy flags below.",
+      "provenance": {
+        "verified": true,
+        "source_type": "DETERMINISTIC_DIFF",
+        "source_id": "RULE_NEWLY_ADDED",
+        "evidence_text": "DISCHARGE salt(s) [Amoxicillin 500 mg, Clavulanic Acid 125 mg] absent from HOME bucket."
+      }
+    }
+  ],
+  "summary_counts": {
+    "critical": 5,
+    "moderate": 1,
+    "info": 3,
+    "matched": 2,
+    "omitted": 1,
+    "newly_added": 1,
+    "brand_switch_overlaps": 2,
+    "needs_nurse_confirmation": 0,
+    "unresolved_brands": 0
+  },
+  "nabh_ready": true
+}
