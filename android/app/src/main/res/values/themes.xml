@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pure White Liquid-Glass Light Theme ONLY. Strictly NO values-night dark overrides. -->
+    <style name="Theme.Nijoush.Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/nijoush_canvas_base</item>
+        <item name="android:statusBarColor">@color/nijoush_canvas_base</item>
+        <item name="android:navigationBarColor">@color/nijoush_canvas_base</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+
+    <color name="nijoush_canvas_base">#F7F9FB</color>
+    <color name="nijoush_pure_white">#FFFFFF</color>
+    <color name="nijoush_mineral_petrol">#0B3B49</color>
+</resources>
