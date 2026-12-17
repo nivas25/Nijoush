@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Nijoush" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/white</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/nijoush_splash_background</item>
+    </style>
+
+    <style name="Theme.Nijoush.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/nijoush_splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_swan</item>
+        <item name="postSplashScreenTheme">@style/Theme.Nijoush</item>
+    </style>
+</resources>
