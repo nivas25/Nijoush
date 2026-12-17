@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">NIJOUSH</string>
-    <string name="app_subtitle">Clinical Medication Reconciliation Copilot</string>
-    <string name="offline_badge">100% Offline Ground-Truth Active</string>
-    <string name="nurse_gate_title">Verify Handwritten Medication</string>
-    <string name="nabh_ready_label">NABH 6th Ed. MOM Ready</string>
-</resources>
