@@ -1,0 +1,631 @@
+﻿--------- beginning of system
+12-20 23:22:49.022 W/ActivityManager( 1976): setHasOverlayUi called on unknown pid: 11588
+--------- beginning of main
+12-20 23:22:49.023 I/SurfaceFlinger( 1430): setDesiredDisplayModeSpecs: calling_process=system_server
+12-20 23:22:49.023 I/SurfaceFlinger( 1430): setDesiredDisplayModeSpecs: policy={defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 120.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 120.00 Hz]} idleScreenConfig=nullptr}
+12-20 23:22:49.023 I/RefreshRateSelector( 1430): Display 4627039422300187648 policy changed
+12-20 23:22:49.023 I/RefreshRateSelector( 1430): Previous: {defaultModeId=1, allowGroupSwitching=false, primaryRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 90.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 90.00 Hz]} idleScreenConfig=nullptr}
+12-20 23:22:49.023 I/RefreshRateSelector( 1430): Current:  DisplayManagerPolicy{defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 120.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 120.00 Hz]} idleScreenConfig=nullptr}
+12-20 23:22:49.023 I/RefreshRateSelector( 1430): 3 mode changes were performed under the previous policy
+12-20 23:22:49.023 E/SurfaceFlinger( 1430): MtkDuration override mode is disabled
+12-20 23:22:49.023 I/PowerHalWrapper( 1430): updateFps(): 120
+12-20 23:22:49.027 I/hwcomposer( 1360): [HWCDisplay] (0) setActiveConfigWithConstraints config:0  
+12-20 23:22:49.027 I/hwcomposer( 1360): [HWCDisplay] setActiveConfigWithConstraints(), now 445222163923690, diff 150462, estimated_applied_time 11111111 queued_size:0  
+12-20 23:22:49.027 I/NT-WPOffsetInterpolator( 2784): setWallpaperOffsets mCurrentOffset = 0.0
+--------- beginning of kernel
+12-20 23:22:48.766 I/        ( 1740): [DISP]mtk_drm_crtc_mode_check++ from 1 to 0
+12-20 23:22:48.766 I/        ( 1740): [DISP]mtk_crtc_disp_mode_switch_begin++ from 1 to 0
+12-20 23:22:48.766 I/        ( 1740): [DISP]mtk_crtc_disp_mode_switch_begin++ from 90 to 120
+12-20 23:22:48.766 I/[DISP][fps]( 1740): drm_invoke_fps_chg_callbacks,new_fps =120
+12-20 23:22:48.766 I/        (  253): [DISP]mtk_drm_mode_switch_thread++
+12-20 23:22:48.766 I/        ( 1740): [DISP]mtk_crtc_disp_mode_switch_begin--
+12-20 23:22:48.766 I/        (  253): [DISP]mtk_drm_mode_switch_thread--
+12-20 23:22:49.035 I/NT-TopTaskTracker( 2784): Found recent activity taskId = 6
+12-20 23:22:49.035 I/cqdx    (31459): onResume
+12-20 23:22:49.036 W/ejwt    (31459): missing event name
+12-20 23:22:49.036 I/cpvm    (31459): onResume
+12-20 23:22:49.037 I/AIWidgetAIWidgetController( 2784): setWidgetsTouchable last=true, new=false, reason=NTDragLayer FloatingView isAdd=true, force=false
+12-20 23:22:49.037 I/PowerHalWrapper( 1430): updateFps(): 120
+12-20 23:22:49.037 I/PowerHalWrapper( 1430): mEnableMultiDisplayMode enable=0 fps=120
+12-20 23:22:49.037 I/mtkpower_client( 1430): PowerHal_Wrap_EnableMultiDisplayMode, enable:0 fps:120 CurMultiDisplayMode:-1
+12-20 23:22:49.038 I/PowerHalWrapper( 1430): updateFps(): 120
+12-20 23:22:49.038 I/DisplayDeviceRepository( 1976): Display device changed render timings: "Built-in Screen", renderFrameRate=120.00001, presentationDeadlineNanos=13300000, appVsyncOffsetNanos=1099999, frameRateOverrides=[]
+12-20 23:22:49.039 I/hwcomposer( 1360): [HWCDisplay] updateAppliedConfigState: applied config complete[idx:19422, config:0]  
+12-20 23:22:49.042 I/NTWidget-Host( 2784): Call HostView Resume at onUpdate: WidgetId = 107,position = 1
+12-20 23:22:49.043 I/BufferQueueProducer( 1430): [com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730](this:0xb400007acc6eadf8,id:-1,api:0,p:-1,c:1430) queueBuffer: fps=0.03 dur=31007.92 max=31007.92 min=31007.92
+12-20 23:22:49.045 E/FrameEvents( 2784): addRelease: Did not find frame.
+12-20 23:22:49.048 E/NT-PreloadBadgeHelper( 2784): registerContentObserver failed: java.lang.SecurityException: Failed to find provider com.nothing.appservice.preload for user 0; expected to find a valid ContentProvider for this authority
+12-20 23:22:49.049 I/NT-WPOffsetInterpolator( 2784): setWallpaperOffsets mCurrentOffset = 0.0
+12-20 23:22:49.050 E/nandpayrecharge(11602): hiddenapi: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setUseSessionTickets(Z)V (runtime_flags=CorePlatformApi, domain=core-platform, api=max-target-q,core-platform-api) from LfW8OH6/crne46/wlN4S5; (domain=app, TargetSdkVersion=36) using reflection: denied
+12-20 23:22:49.051 E/nandpayrecharge(11602): hiddenapi: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (runtime_flags=CorePlatformApi, domain=core-platform, api=max-target-q,core-platform-api) from LfW8OH6/crne46/wlN4S5; (domain=app, TargetSdkVersion=36) using reflection: denied
+12-20 23:22:49.051 E/nandpayrecharge(11602): hiddenapi: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setUseSessionTickets(Z)V (runtime_flags=0, domain=core-platform, api=max-target-q) from LfW8OH6/crne46/wlN4S5; (domain=app, TargetSdkVersion=36) using reflection: denied
+12-20 23:22:49.051 W/HWUI    ( 2784): Image decoding logging dropped!
+12-20 23:22:49.053 W/HWUI    ( 2784): Image decoding logging dropped!
+12-20 23:22:49.061 E/ActivityThread( 2784): Failed to find provider info for com.nothing.appservice.preload
+12-20 23:22:49.061 W/NT-PreloadBadgeHelper( 2784): queryBadgeStates: cursor is null, got no data from AppService
+12-20 23:22:49.062 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=2
+12-20 23:22:49.064 E/Tethering( 2583): [BpfCoordinator] ERROR Could not insert entry (iif: 107, dstMac: 9e:06:80:77:15:23, l4proto: 6, src4: /10.139.141.71, dst4: /172.217.116.4, srcPort: 63240, dstPort: 443, oif: 15, ethDstMac: 00:00:00:00:00:00, ethSrcMac: 00:00:00:00:00:00, ethProto: 2048, pmtu: 1500, src46: /10.132.244.158, dst46: /172.217.116.4, srcPort: 63240, dstPort: 443, lastUsed: 0): android.system.ErrnoException: nativeWriteToMapEntry failed: E2BIG (Argument list too long)
+12-20 23:22:49.065 E/Tethering( 2583): [BpfCoordinator] ERROR Could not insert entry (iif: 15, dstMac: 00:00:00:00:00:00, l4proto: 6, src4: /172.217.116.4, dst4: /10.132.244.158, srcPort: 443, dstPort: 63240, oif: 107, ethDstMac: 74:d8:3e:de:0d:d2, ethSrcMac: 9e:06:80:77:15:23, ethProto: 2048, pmtu: 1500, src46: /172.217.116.4, dst46: /10.139.141.71, srcPort: 443, dstPort: 63240, lastUsed: 0): android.system.ErrnoException: nativeWriteToMapEntry failed: E2BIG (Argument list too long)
+12-20 23:22:49.065 I/mtkpower@impl( 1395): [setMode] type:6, enabled:1
+12-20 23:22:49.065 E/mtkpower@impl( 1395): [setMode] unknown type
+12-20 23:22:49.068 I/BufferQueueProducer( 1430): [FramebufferSurface](this:0xb400007a7c44d940,id:-1,api:1,p:1430,c:1430) queueBuffer: fps=0.67 dur=1493.57 max=1493.57 min=1493.57
+12-20 23:22:49.069 I/hwcomposer( 1360): [DBQ] (q2:0xb400007598670aa0) Buffer queue is created with size(3), m_id(44791), q2  
+12-20 23:22:49.069 I/hwcomposer( 1360): [DBQ] (q2:0xb400007598670aa0) Reallocate Slot(0), pool(0 -> 0) size(0 -> 10333440) secure(0 -> 0)  
+12-20 23:22:49.069 I/AiAiEcho( 3693): AppPredictionInputConnectorImpl#onRequestPredictionUpdate uiSurface=home
+12-20 23:22:49.071 I/hwcomposer( 1360): [DBQ] (q2:0xb400007598670aa0) Alloc Slot(0), handle=0xb4000076086709b0 c=0 w=1080 h=2392 p=1088 ys=1088 vs=2392 f=2 sec=0 sh=0, usage=0x800  
+12-20 23:22:49.071 W/hwcomposer( 1360): [NOD] mapDataspace2DPGamut: unknown gamut value: 0(ds=0)  
+12-20 23:22:49.074 I/ImeTracker( 1976): com.nothing.launcher:e362dca8: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-20 23:22:49.077 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=3
+12-20 23:22:49.080 I/SubtypeOperator( 3412): SubtypeOperator$1.onBindInput():53 
+12-20 23:22:49.082 I/GoogleInputMethodService( 3412): GoogleInputMethodService.onFinishInput():2477 
+12-20 23:22:49.082 I/GoogleInputMethodService( 3412): GoogleInputMethodService.onStartInput():1614 onStartInput(EditorInfo{EditorInfo{packageName=com.nothing.launcher, inputType=80001, inputTypeString=Normal[NoSuggestion], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=10000003, privateImeOptions=null, actionName=SEARCH, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[], initialToolType=1}}, false)
+12-20 23:22:49.082 I/LatinInputMethodServiceBase( 3412): LatinInputMethodServiceBase.updateInputViewCoverNavigation():364 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-20 23:22:49.083 I/HardKeyTracker( 3412): HardKeyTracker.unregisterKeySequence():259 Unregister key sequence qxb{labelResId=2132020435, callback=ggc@aca10f5, lastModifier=2, keyCodes=[56], actions=[0]}
+12-20 23:22:49.083 I/HardKeyTracker( 3412): HardKeyTracker.unregisterKeySequence():259 Unregister key sequence qxb{labelResId=2132020435, callback=ggc@bb20e8a, lastModifier=0, keyCodes=[317], actions=[0]}
+12-20 23:22:49.083 I/HardKeyTracker( 3412): HardKeyTracker.registerKeySequence():201 Register key sequence qxb{labelResId=2132020435, callback=ggc@5aa8956, lastModifier=2, keyCodes=[56], actions=[0]}
+12-20 23:22:49.084 I/HardKeyTracker( 3412): HardKeyTracker.registerKeySequence():201 Register key sequence qxb{labelResId=2132020435, callback=ggc@df8ddd7, lastModifier=0, keyCodes=[317], actions=[0]}
+12-20 23:22:49.084 E/Tethering( 2583): [BpfCoordinator] ERROR Could not insert entry (iif: 107, dstMac: 9e:06:80:77:15:23, l4proto: 6, src4: /10.139.141.71, dst4: /172.217.116.4, srcPort: 63240, dstPort: 443, oif: 15, ethDstMac: 00:00:00:00:00:00, ethSrcMac: 00:00:00:00:00:00, ethProto: 2048, pmtu: 1500, src46: /10.132.244.158, dst46: /172.217.116.4, srcPort: 63240, dstPort: 443, lastUsed: 0): android.system.ErrnoException: nativeWriteToMapEntry failed: E2BIG (Argument list too long)
+12-20 23:22:49.084 E/Tethering( 2583): [BpfCoordinator] ERROR Could not insert entry (iif: 15, dstMac: 00:00:00:00:00:00, l4proto: 6, src4: /172.217.116.4, dst4: /10.132.244.158, srcPort: 443, dstPort: 63240, oif: 107, ethDstMac: 74:d8:3e:de:0d:d2, ethSrcMac: 9e:06:80:77:15:23, ethProto: 2048, pmtu: 1500, src46: /172.217.116.4, dst46: /10.139.141.71, srcPort: 443, dstPort: 63240, lastUsed: 0): android.system.ErrnoException: nativeWriteToMapEntry failed: E2BIG (Argument list too long)
+12-20 23:22:49.087 I/ImeTracker( 2784): com.nothing.launcher:e362dca8: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-20 23:22:49.088 I/ImeTracker( 1976): system_server:251d4b94: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-20 23:22:49.091 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=4
+12-20 23:22:49.091 I/ImeTracker( 1976): system_server:251d4b94: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-20 23:22:49.091 I/Module  ( 3412): DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 0, locked = false
+12-20 23:22:49.094 I/PowerHalWrapper( 1976): amsBoostStop AMS_BOOST_PACK_SWITCH:true, AMS_BOOST_ACT_SWITCH:false, AMS_BOOST_PROCESS_CREATE:false, AMS_BOOST_PROCESS_CREATE_FOR_GAME:false, AMS_BOOST_HOT_LAUNCH:false 
+12-20 23:22:49.095 I/NTWidget-Client( 8501): Receive method call: actionRefresh, widgetId = 107
+12-20 23:22:49.095 I/libPowerHal( 1395): [mtkPowerHint] hint:22, hold:500, ext:30, ext_hold:1500
+12-20 23:22:48.815 I/[wlan][28338]qmFlushTimeoutReorderBubble(28338): (QM INFO) QM:(Bub Timeout) 0:0 Bub(1)[1183]{1183,1246} -> Bub(0)[1183]{1202,1265}
+12-20 23:22:49.097 I/Module  ( 3412): DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 1, locked = false
+12-20 23:22:49.097 I/libPowerHal( 1395): [perfLockAcq] idx:5 hdl:342442 hint:22 pid:1395 tid:1395 duration:500 lock_user:vendor.mediatek => ret_hdl:342442
+12-20 23:22:49.097 I/libPowerHal( 1395): [setClusterFreq] MTKPOWER_HINT_PACK_SWITCH set cpufreq[0] min:2000000 max:-1 cpufreq[1] min:2500000 max:-1 
+12-20 23:22:49.097 I/libPowerHal( 1395): [setGPUFreq] MTKPOWER_HINT_PACK_SWITCH user set gpu freq min:15, max:-1
+12-20 23:22:49.097 I/libPowerHal( 1395): MTKPOWER_HINT_PACK_SWITCH: set gpu opp level max: 0
+12-20 23:22:49.098 I/libPowerHal( 1395): [setGPUFreq] Soft min/max = (15, 0); Hard min/max = (35, 0)
+12-20 23:22:49.098 I/libPowerHal( 1395): [setGPUFreq] final min/max = (15, 0)
+12-20 23:22:49.098 I/libPowerHal( 1395): MTKPOWER_HINT_PACK_SWITCH: set gpu opp level: 15
+12-20 23:22:49.098 I/libPowerHal( 1395): MTKPOWER_HINT_PACK_SWITCH: set gpu opp level max: 0
+12-20 23:22:49.099 I/libPowerHal( 1395): [perfLockRel] hdl:342440, idx:3
+12-20 23:22:49.099 I/libPowerHal( 1395): [unsetGPUFreq] current min:15, max:0; scn_gpu_min:15, scn_gpu_max:-1; scn_gpu_min(HL):-1, scn_gpu_max(HL):-1
+12-20 23:22:49.099 I/libPowerHal( 1395): [setGPUFreq] Soft min/max = (15, 0); Hard min/max = (35, 0)
+12-20 23:22:49.099 I/libPowerHal( 1395): [setGPUFreq] final min/max = (15, 0)
+12-20 23:22:49.099 I/libPowerHal( 1395): MTKPOWER_HINT_PACK_SWITCH: set gpu opp level: 15
+12-20 23:22:49.099 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=5
+12-20 23:22:49.099 I/libPowerHal( 1395): MTKPOWER_HINT_PACK_SWITCH: set gpu opp level max: 0
+12-20 23:22:49.101 I/SurfaceFlinger( 1430): onHandleDestroyed: layerId=165207, name=Surface(name=db4733d InputMethod)/@0xa70347e - animation-leash of insets_animation#165207
+12-20 23:22:49.101 I/libPowerHal( 1395): [perfLockAcq] idx:6 hdl:342443 hint:30 pid:1395 tid:1395 duration:1500 lock_user:vendor.mediatek => ret_hdl:342443
+12-20 23:22:49.102 W/PackageConfigPersister( 1976): App-specific configuration not found for packageName: com.nothing.launcher and userId: 0
+12-20 23:22:49.107 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=6
+12-20 23:22:49.116 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=7
+12-20 23:22:49.124 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=8
+12-20 23:22:49.132 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=9
+12-20 23:22:49.133 I/NTWidget-Client( 8501): Call handleCardRefresh, target method = onHostViewResumed
+12-20 23:22:49.141 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=10
+12-20 23:22:49.149 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=11
+12-20 23:22:49.150 I/AiAiEcho( 3693): AppPredictionInputConnectorImpl#onRequestPredictionUpdate uiSurface=widgets
+12-20 23:22:49.151 I/NT-QuickstepModelDelegate( 2784): handleUpdate: no diff for -102
+12-20 23:22:49.157 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=12
+12-20 23:22:49.166 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=13
+12-20 23:22:49.174 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=14
+12-20 23:22:49.182 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=15
+12-20 23:22:49.191 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=16
+12-20 23:22:49.199 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=17
+12-20 23:22:49.207 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=18
+12-20 23:22:49.216 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=19
+12-20 23:22:49.216 I/android.hardware.thermal-service.mediatek( 1390): getTemperaturesWithType TemperatureType: 3
+12-20 23:22:49.216 W/android.hardware.thermal-service.mediatek( 1390): i=0 tz_data[i].tz_idx[0]=10
+12-20 23:22:49.216 W/android.hardware.thermal-service.mediatek( 1390): i=1 tz_data[i].tz_idx[0]=10
+12-20 23:22:49.216 W/android.hardware.thermal-service.mediatek( 1390): i=2 tz_data[i].tz_idx[0]=7
+12-20 23:22:49.216 W/android.hardware.thermal-service.mediatek( 1390): i=3 tz_data[i].tz_idx[0]=56
+12-20 23:22:49.216 I/android.hardware.thermal-service.mediatek( 1390): fill_temperatures filterType1 name: SKIN type: SKIN throttlingStatus: NONE value: 37.482 ret_temps size 0
+12-20 23:22:49.216 W/android.hardware.thermal-service.mediatek( 1390): i=4 tz_data[i].tz_idx[0]=0
+12-20 23:22:49.216 W/android.hardware.thermal-service.mediatek( 1390): i=5 tz_data[i].tz_idx[0]=51
+12-20 23:22:49.216 W/android.hardware.thermal-service.mediatek( 1390): i=6 tz_data[i].tz_idx[0]=-1
+12-20 23:22:49.216 W/android.hardware.thermal-service.mediatek( 1390): i=7 tz_data[i].tz_idx[0]=-1
+12-20 23:22:49.216 W/android.hardware.thermal-service.mediatek( 1390): i=8 tz_data[i].tz_idx[0]=-1
+12-20 23:22:49.216 W/android.hardware.thermal-service.mediatek( 1390): i=9 tz_data[i].tz_idx[0]=10
+12-20 23:22:49.216 W/android.hardware.thermal-service.mediatek( 1390): i=10 tz_data[i].tz_idx[0]=10
+12-20 23:22:49.216 W/android.hardware.thermal-service.mediatek( 1390): i=11 tz_data[i].tz_idx[0]=-1
+12-20 23:22:49.216 W/android.hardware.thermal-service.mediatek( 1390): i=12 tz_data[i].tz_idx[0]=-1
+12-20 23:22:49.216 W/android.hardware.thermal-service.mediatek( 1390): i=13 tz_data[i].tz_idx[0]=10
+12-20 23:22:49.224 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=20
+12-20 23:22:49.230 I/NTWidget-Host( 2784): Call HostView Resume at onUpdate: WidgetId = 109,position = 2
+12-20 23:22:49.232 I/NTWidget-Client( 8505): Receive method call: actionRefresh, widgetId = 109
+12-20 23:22:49.232 I/NTWidget-QuotesCardProvider( 8505): Widget onHostViewResumed: 109
+12-20 23:22:49.232 I/NTWidget-CardWidgetService( 3440): getWidgetOptions, widgetId = 109
+12-20 23:22:49.233 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=21
+12-20 23:22:49.236 I/NTWidget-Service( 3440): CardServiceCenter Provider receive call: partUpdateWidget, 109, Bundle[mParcelledData.dataSize=5460],callingPackage = com.nothing.communitywidgets
+12-20 23:22:49.237 I/NTWidget-Client( 8505): Call handleCardRefresh, target method = onHostViewResumed
+12-20 23:22:49.241 I/NTWidget-Host( 2784): Receive callback viewDataChanged. widgetId = 109
+12-20 23:22:49.241 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=22
+12-20 23:22:49.241 I/NTWidget-Host( 2784): Receive callback viewDataChanged. widgetId = 109
+12-20 23:22:49.243 I/mtkpower@impl( 1395): [setMode] type:6, enabled:0
+12-20 23:22:49.243 E/mtkpower@impl( 1395): [setMode] unknown type
+12-20 23:22:49.249 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=23
+12-20 23:22:49.258 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=24
+12-20 23:22:49.266 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=25
+12-20 23:22:49.274 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=26
+12-20 23:22:49.280 I/NTWidget-Host( 2784): Call HostView Resume at onUpdate: WidgetId = 113,position = 3
+12-20 23:22:49.283 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=27
+12-20 23:22:49.291 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=28
+12-20 23:22:49.299 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=29
+12-20 23:22:49.308 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=30
+12-20 23:22:49.316 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=31
+12-20 23:22:49.321 I/NTWidget-Host( 2784): Call HostView Resume at onUpdate: WidgetId = 114,position = 4
+12-20 23:22:49.324 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=32
+12-20 23:22:49.063 I/[DISP]mtk_dsi_esd_cmp(  245): expect[0x9c], read[0x9c]
+12-20 23:22:49.333 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=33
+12-20 23:22:49.341 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=34
+12-20 23:22:49.349 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=35
+12-20 23:22:49.358 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=36
+12-20 23:22:49.363 I/NTWidget-Host( 2784): Call HostView Resume at onUpdate: WidgetId = 115,position = 5
+12-20 23:22:49.364 E/Tethering( 2583): [BpfCoordinator] ERROR Could not insert entry (iif: 107, dstMac: 9e:06:80:77:15:23, l4proto: 6, src4: /10.139.141.71, dst4: /104.18.32.47, srcPort: 62382, dstPort: 443, oif: 15, ethDstMac: 00:00:00:00:00:00, ethSrcMac: 00:00:00:00:00:00, ethProto: 2048, pmtu: 1500, src46: /10.132.244.158, dst46: /104.18.32.47, srcPort: 62382, dstPort: 443, lastUsed: 0): android.system.ErrnoException: nativeWriteToMapEntry failed: E2BIG (Argument list too long)
+12-20 23:22:49.364 I/NTWidget-Client( 3397): Receive method call: actionRefresh, widgetId = 115
+12-20 23:22:49.364 E/Tethering( 2583): [BpfCoordinator] ERROR Could not insert entry (iif: 15, dstMac: 00:00:00:00:00:00, l4proto: 6, src4: /104.18.32.47, dst4: /10.132.244.158, srcPort: 443, dstPort: 62382, oif: 107, ethDstMac: 74:d8:3e:de:0d:d2, ethSrcMac: 9e:06:80:77:15:23, ethProto: 2048, pmtu: 1500, src46: /104.18.32.47, dst46: /10.139.141.71, srcPort: 443, dstPort: 62382, lastUsed: 0): android.system.ErrnoException: nativeWriteToMapEntry failed: E2BIG (Argument list too long)
+12-20 23:22:49.099 I/[wlan][28338]qmFlushTimeoutReorderBubble(28338): (QM INFO) QM:(Bub Timeout) 0:0 Bub(1)[1202]{1202,1265} -> Bub(0)[1202]{1209,1272}
+12-20 23:22:49.366 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=37
+12-20 23:22:49.370 I/NTWidget-Client( 3397): Call handleCardRefresh, target method = onHostViewResumed
+12-20 23:22:49.374 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=38
+12-20 23:22:49.379 I/NTWidget-CardWidgetService( 3440): getWidgetOptions, widgetId = 115
+12-20 23:22:49.383 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=39
+12-20 23:22:49.391 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=40
+12-20 23:22:49.397 I/NT-TransitionSmoothHelper( 2784): clear
+12-20 23:22:49.397 I/NTWidget-Host( 2784): Call HostView Resume at onUpdate: WidgetId = 116,position = 6
+12-20 23:22:49.397 I/SurfaceFlinger( 1430): onHandleDestroyed: layerId=165212, name=Surface(name=WallpaperWindowToken{9c039ad showWhenLocked=false})/@0x57e750_transition-leash#165212
+12-20 23:22:49.397 I/NT-WPOffsetInterpolator( 2784): setWallpaperOffsets mCurrentOffset = 0.0
+12-20 23:22:49.400 W/ActivityManager( 1976): pid 1976 system sent binder code 7 with flags 1 to frozen apps and got error -32
+12-20 23:22:49.400 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=41
+12-20 23:22:49.401 I/SurfaceFlinger( 1430): onHandleDestroyed: layerId=165209, name=Transition Root: Task=1#165209
+12-20 23:22:49.402 W/WindowManager( 1976): Exception thrown during dispatchAppVisibility Window{b957568 u0 com.nijoush.app/com.nijoush.app.MainActivity EXITING}
+12-20 23:22:49.402 W/WindowManager( 1976): android.os.DeadObjectException
+12-20 23:22:49.402 W/WindowManager( 1976): 	at android.os.BinderProxy.transactNative(Native Method)
+12-20 23:22:49.402 W/WindowManager( 1976): 	at android.os.BinderProxy.transact(BinderProxy.java:599)
+12-20 23:22:49.402 W/WindowManager( 1976): 	at android.view.IWindow$Stub$Proxy.dispatchAppVisibility(IWindow.java:571)
+12-20 23:22:49.402 W/WindowManager( 1976): 	at com.android.server.wm.WindowState.sendAppVisibilityToClients(WindowState.java:3246)
+12-20 23:22:49.402 W/WindowManager( 1976): 	at com.android.server.wm.WindowContainer.sendAppVisibilityToClients(WindowContainer.java:1333)
+12-20 23:22:49.402 W/WindowManager( 1976): 	at com.android.server.wm.WindowToken.setClientVisible(WindowToken.java:395)
+12-20 23:22:49.402 W/WindowManager( 1976): 	at com.android.server.wm.ActivityRecord.setClientVisible(ActivityRecord.java:6954)
+12-20 23:22:49.402 W/WindowManager( 1976): 	at com.android.server.wm.ActivityRecord.commitVisibility(ActivityRecord.java:5790)
+12-20 23:22:49.402 W/WindowManager( 1976): 	at com.android.server.wm.Transition.finishTransition(Transition.java:1584)
+12-20 23:22:49.402 W/WindowManager( 1976): 	at com.android.server.wm.TransitionController.finishTransition(TransitionController.java:1107)
+12-20 23:22:49.402 W/WindowManager( 1976): 	at com.android.server.wm.WindowOrganizerController.finishTransition(WindowOrganizerController.java:502)
+12-20 23:22:49.402 W/WindowManager( 1976): 	at android.window.IWindowOrganizerController$Stub.onTransact(IWindowOrganizerController.java:276)
+12-20 23:22:49.402 W/WindowManager( 1976): 	at com.android.server.wm.WindowOrganizerController.onTransact(WindowOrganizerController.java:225)
+12-20 23:22:49.402 W/WindowManager( 1976): 	at android.os.Binder.execTransactInternal(Binder.java:1446)
+12-20 23:22:49.402 W/WindowManager( 1976): 	at android.os.Binder.execTransact(Binder.java:1385)
+12-20 23:22:49.402 W/Process ( 1976): Unable to open /proc/11588/status
+12-20 23:22:49.403 I/SurfaceFlinger( 1430): onHandleDestroyed: layerId=165199, name=93dec1b ActivityRecordInputSink com.nijoush.app/.MainActivity#165199
+12-20 23:22:49.408 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=42
+12-20 23:22:49.410 I/SurfaceFlinger( 1430): onHandleDestroyed: layerId=165211, name=Surface(name=Task=945)/@0x6163c02_transition-leash#165211
+12-20 23:22:49.410 I/SurfaceFlinger( 1430): onHandleDestroyed: layerId=165210, name=Surface(name=Task=1)/@0xecfa0e4_transition-leash#165210
+12-20 23:22:49.145 I/[wlan][28348]statsParseUDPInfo(28348): (TX INFO) <TX> DNS: IPID[0x7fc9] TransID[0x8123] SeqNo[86]
+12-20 23:22:49.145 I/[wlan][28338]rsnCheckBipKeyInstalled(28338): (RSN INFO) AP-STA PMF capable
+12-20 23:22:49.145 I/[wlan][28338]nic_txd_v2_compose(28338): (TX INFO) TX[DNS] WIDX[6] PID[19]
+12-20 23:22:49.145 I/[wlan][28348]statsParseUDPInfo(28348): (TX INFO) <TX> DNS: IPID[0x7fca] TransID[0xebbd] SeqNo[87]
+12-20 23:22:49.146 I/[wlan][28338]wlanPktTxDone(28338): (TX INFO) TX DONE, Type[DNS] Tag[0x5ab1f500] WIDX:PID[6:19] SN[83] Status[0], SeqNo: 86
+12-20 23:22:49.416 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=43
+12-20 23:22:49.417 I/SurfaceFlinger( 1430): onHandleDestroyed: layerId=165217, name=Task=945#165217
+12-20 23:22:49.417 I/SurfaceFlinger( 1430): onHandleDestroyed: layerId=165195, name=ActivityRecord{224406417 u0 com.nijoush.app/.MainActivity t945}#165195
+12-20 23:22:49.417 I/SurfaceFlinger( 1430): onHandleDestroyed: layerId=165200, name=b957568 com.nijoush.app/com.nijoush.app.MainActivity#165200
+12-20 23:22:49.417 I/SurfaceFlinger( 1430): onHandleDestroyed: layerId=165203, name=com.nijoush.app/com.nijoush.app.MainActivity#165203
+12-20 23:22:49.425 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=44
+12-20 23:22:49.425 E/BpTransactionCompletedListener( 1430): Failed to transact (-32)
+12-20 23:22:49.433 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=45
+12-20 23:22:49.438 I/NTWidget-Host( 2784): Call HostView Resume at onUpdate: WidgetId = 130,position = 7
+12-20 23:22:49.440 I/NTWidget-Client( 3397): Receive method call: actionRefresh, widgetId = 130
+12-20 23:22:49.441 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=46
+12-20 23:22:49.443 I/NTWidget-Client( 3397): Call handleCardRefresh, target method = onHostViewResumed
+12-20 23:22:49.450 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=47
+12-20 23:22:49.458 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=48
+12-20 23:22:49.466 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=49
+12-20 23:22:49.475 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=50
+12-20 23:22:49.483 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=51
+12-20 23:22:49.491 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=52
+12-20 23:22:49.497 I/NTWidget-Host( 2784): Call HostView Resume at onUpdate: WidgetId = 145,position = 8
+12-20 23:22:49.500 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=53
+12-20 23:22:49.508 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=54
+12-20 23:22:49.517 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=55
+12-20 23:22:49.525 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=56
+12-20 23:22:49.533 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=57
+12-20 23:22:49.541 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=58
+12-20 23:22:49.549 I/Choreographer(11602): Skipped 58 frames!  The application may be doing too much work on its main thread.
+12-20 23:22:49.550 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=59
+12-20 23:22:49.558 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=60
+12-20 23:22:49.567 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=61
+12-20 23:22:49.572 I/NTWidget-Host( 2784): Call HostView Resume at onUpdate: WidgetId = 147,position = 9
+12-20 23:22:49.575 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=62
+12-20 23:22:49.581 I/NT-WPOffsetInterpolator( 2784): setWallpaperOffsets mCurrentOffset = 0.0
+12-20 23:22:49.583 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=63
+12-20 23:22:49.589 I/AIWidgetAIWidgetController( 2784): setWidgetsTouchable last=false, new=true, reason=NTDragLayer FloatingView isAdd=false, force=false
+12-20 23:22:49.592 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=64
+12-20 23:22:49.599 I/mtkpower@impl( 1395): [powerd_req] TIMER_MSG_PERF_LOCK_TIMEOUT hdl:342442
+12-20 23:22:49.599 I/libPowerHal( 1395): [perfLockRel] hdl:342442, idx:5
+12-20 23:22:49.599 I/libPowerHal( 1395): [setClusterFreq]  set cpu_ctrl cpufreq: -1 -1 -1 -1 
+12-20 23:22:49.599 I/libPowerHal( 1395): [unsetGPUFreq] current min:15, max:0; scn_gpu_min:15, scn_gpu_max:-1; scn_gpu_min(HL):-1, scn_gpu_max(HL):-1
+12-20 23:22:49.599 I/libPowerHal( 1395): MTKPOWER_HINT_PACK_SWITCH: set gpu opp level: 35
+12-20 23:22:49.599 I/libPowerHal( 1395): MTKPOWER_HINT_PACK_SWITCH: set gpu opp level max: 0
+12-20 23:22:49.599 I/libPowerHal( 1395): [setGPUFreq] Soft min/max = (35, 0); Hard min/max = (35, 0)
+12-20 23:22:49.599 I/libPowerHal( 1395): [setGPUFreq] final min/max = (35, 0)
+12-20 23:22:49.599 I/libPowerHal( 1395): MTKPOWER_HINT_PACK_SWITCH: set gpu opp level: 35
+12-20 23:22:49.599 I/libPowerHal( 1395): MTKPOWER_HINT_PACK_SWITCH: set gpu opp level max: 0
+12-20 23:22:49.599 I/libPowerHal( 1395): [PD] MTKPOWER_HINT_PACK_SWITCH update cmd:1408300 param:40
+12-20 23:22:49.600 I/libPowerHal( 1395): [setDvfsrcDevFreqOpp] opp:2, freq:4212000000
+12-20 23:22:49.600 I/libPowerHal( 1395): [PD] MTKPOWER_HINT_PACK_SWITCH update cmd:1000000 param:2
+12-20 23:22:49.600 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=65
+12-20 23:22:49.601 I/hwcomposer( 1360): [HWCDisplay] [Display_0 (type:1, mode:2)] fps:86.501595,dur:1005.76,max:154.77,min:4.57  
+12-20 23:22:49.608 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=66
+12-20 23:22:49.616 E/Tethering( 2583): [BpfCoordinator] ERROR Could not insert entry (iif: 107, dstMac: 9e:06:80:77:15:23, l4proto: 6, src4: /10.139.141.71, dst4: /104.18.32.47, srcPort: 62382, dstPort: 443, oif: 15, ethDstMac: 00:00:00:00:00:00, ethSrcMac: 00:00:00:00:00:00, ethProto: 2048, pmtu: 1500, src46: /10.132.244.158, dst46: /104.18.32.47, srcPort: 62382, dstPort: 443, lastUsed: 0): android.system.ErrnoException: nativeWriteToMapEntry failed: E2BIG (Argument list too long)
+12-20 23:22:49.616 E/Tethering( 2583): [BpfCoordinator] ERROR Could not insert entry (iif: 15, dstMac: 00:00:00:00:00:00, l4proto: 6, src4: /104.18.32.47, dst4: /10.132.244.158, srcPort: 443, dstPort: 62382, oif: 107, ethDstMac: 74:d8:3e:de:0d:d2, ethSrcMac: 9e:06:80:77:15:23, ethProto: 2048, pmtu: 1500, src46: /104.18.32.47, dst46: /10.139.141.71, srcPort: 443, dstPort: 62382, lastUsed: 0): android.system.ErrnoException: nativeWriteToMapEntry failed: E2BIG (Argument list too long)
+12-20 23:22:49.617 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=67
+12-20 23:22:49.351 I/[wlan][28338]qmFlushTimeoutReorderBubble(28338): (QM INFO) QM:(Bub Timeout) 0:0 Bub(1)[1209]{1209,1272} -> Bub(0)[1209]{1243,1306}
+12-20 23:22:49.625 E/SurfaceFlinger( 1430): Out of order buffers detected for RequestedLayerState{com.nothing.launcher/com.android.searchlauncher.SearchLauncher#146730 parentId=94984} producedId=2380 frameNumber=1263 -> producedId=2380 frameNumber=68
+12-20 23:22:49.637 I/CleverTapEventEmitter(11602): Event CleverTapInboxDidInitialize added to buffer.
+12-20 23:22:49.638 I/CleverTap:W4W-5K7-K75Z(11602): Notification channel CT ALL Notifications has been created
+12-20 23:22:49.655 I/adbd    (14251): adbd service requested 'shell,v2,TERM=dumb,raw:am start -W -n com.nijoush.app/.MainActivity'
+12-20 23:22:49.689 W/ActivityTaskManager( 1976): callingPackage for (uid=2000, pid=11994) has no WPC
+12-20 23:22:49.690 W/OptProp ( 1976): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+12-20 23:22:49.690 W/OptProp ( 1976): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+12-20 23:22:49.691 I/mtkpower@impl( 1395): [setMode] type:5, enabled:1
+12-20 23:22:49.691 I/libPowerHal( 1395): [perfLockAcq] idx:3 hdl:342444 hint:68 pid:1395 tid:1395 duration:30000 lock_user:vendor.mediatek => ret_hdl:342444
+12-20 23:22:49.691 I/libPowerHal( 1395): [setClusterFreq] LAUNCH set cpufreq[0] min:2000000 max:-1 cpufreq[1] min:2500000 max:-1 
+12-20 23:22:49.691 I/libPowerHal( 1395): [setClusterFreq]  set cpu_ctrl cpufreq: 2000000 -1 2500000 -1 
+12-20 23:22:49.692 I/libPowerHal( 1395): [PE] LAUNCH update cmd:1408300, param:100
+12-20 23:22:49.692 I/libPowerHal( 1395): [PE] LAUNCH update cmd:300c000, param:15
+12-20 23:22:49.692 I/libPowerHal( 1395): [setDvfsrcDevFreqOpp] opp:1, freq:4212000000
+12-20 23:22:49.692 I/libPowerHal( 1395): [PE] LAUNCH update cmd:1000000 param:1
+12-20 23:22:49.693 W/OptProp ( 1976): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+12-20 23:22:49.693 W/PopUpWinSceneDetector( 2394): Malformat: no colon symbol ':', so discard it.
+12-20 23:22:49.693 W/PopUpWinSceneDetector( 2394): PopUpWinEvent format is wrong! Ignore it
+12-20 23:22:49.694 I/PowerHalWrapper( 1976): amsBoostNotify pid:2784,activity:com.android.searchlauncher.SearchLauncher, package:com.nothing.launcher, mProcessCreatePackcom.nijoush.app 
+12-20 23:22:49.694 I/PowerHalWrapper( 1976): state: 0 
+12-20 23:22:49.694 I/mtkpower_client( 1976): [PowerHal_Wrap_notifyAppState] com.nothing.launcher/com.android.searchlauncher.SearchLauncher pid=2784 activityId:129673748 state:0
+12-20 23:22:49.694 I/IPCThreadState( 1387): oneway function results for code 2 on binder at 0xb40000748ce75ff0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-20 23:22:49.694 I/vendor.mediatek.hardware.mtkpower_applist-service.mediatek( 1387): packName: com.nothing.launcher actName: com.android.searchlauncher.SearchLauncher pid: 2784 uid: 10197 state: 0
+12-20 23:22:49.694 I/MTK_APPList( 1387): [notifyAPPstate] com.nothing.launcher/com.android.searchlauncher.SearchLauncher, pid=2784, uid=10197, state:PAUSED, fps:-1, win:0
+12-20 23:22:49.694 I/MTK_APPList( 1387): [notifyAPPstate] multi_resumed_app_count: 0
+12-20 23:22:49.694 I/MTK_APPList( 1387): [getForegroundAPPCount] 1
+12-20 23:22:49.694 I/MTK_APPList( 1387): [notifyNetdUID] 10197
+12-20 23:22:49.694 W/BoostModuleDispatcher( 2413): Not found identify scenario.
+12-20 23:22:49.695 I/MTK_APPList( 1387): [notifyPID] 2784
+12-20 23:22:49.695 I/libPowerHal( 1395): [perfSetSysInfo] pid type:24, 2784
+12-20 23:22:49.695 I/mtkpower_client( 1387): perf_lock_rel, hdl:342441, tid:1387
+12-20 23:22:49.695 I/libPowerHal( 1395): [perfLockRel] hdl:342441, idx:4
+12-20 23:22:49.695 I/libPowerHal( 1395): [PD] vendor.mediatek update cmd:3408500 param:1
+12-20 23:22:49.695 I/libPowerHal( 1395): [PD] vendor.mediatek update cmd:3408800, param:2
+12-20 23:22:49.695 I/libPowerHal( 1395): [PD] vendor.mediatek update cmd:3408900, param:16
+12-20 23:22:49.695 I/libPowerHal( 1395): [PD] vendor.mediatek update cmd:3408100 param:120
+12-20 23:22:49.695 I/libPowerHal( 1395): [PD] vendor.mediatek update cmd:3408200 param:100
+12-20 23:22:49.695 I/libPowerHal( 1395): [PD] vendor.mediatek update cmd:3408500 param:0
+12-20 23:22:49.695 I/libPowerHal( 1395): [PD] vendor.mediatek update cmd:3408500 param:1
+12-20 23:22:49.695 I/libPowerHal( 1395): [PD] vendor.mediatek update cmd:2004000 param:1
+12-20 23:22:49.695 I/libPowerHal( 1395): [touch_boost_enabled] value:-1
+12-20 23:22:49.695 I/libPowerHal( 1395): [PD] vendor.mediatek update cmd:3408500 param:-1
+12-20 23:22:49.696 I/PowerHalWrapper( 1976): amsBoostNotify AMS_BOOST_PROCESS_CREATE_BOOST:false 
+12-20 23:22:49.696 W/BoostModuleDispatcher( 2413): Not found identify scenario.
+12-20 23:22:49.697 W/BoostModuleDispatcher( 2413): Not found identify scenario.
+12-20 23:22:49.699 I/AppsFilter( 1976): interaction: PackageSetting{180be00 com.android.microdroid.empty_payload/10236} -> PackageSetting{2d27153 com.nijoush.app/10438} BLOCKED
+12-20 23:22:49.428 I/Task-Turbo( 1448): Task-Turbo: task_turbo_feats is change to 15 successfully
+12-20 23:22:49.431 E/SELinux (  502): avc:  denied  { find } for pid=1976 uid=1000 name=vendor.mediatek.hardware.gpuserv.IGpuService/default scontext=u:r:system_server:s0 tcontext=u:object_r:mtk_hal_gpuserv_service:s0 tclass=service_manager permissive=0
+12-20 23:22:49.700 W/BoostModuleDispatcher( 2413): Not found identify scenario.
+12-20 23:22:49.701 I/ActivityTaskManager( 1976): START u0 {flg=0x10000000 xflg=0x5 cmp=com.nijoush.app/.MainActivity} with LAUNCH_MULTIPLE from uid 2000 pid 11994 (BAL_ALLOW_PERMISSION) result code=0
+12-20 23:22:49.715 W/BoostModuleDispatcher( 1976): Not found identify scenario.
+12-20 23:22:49.715 I/NT-AIWidgetAIWidgetInputMonitor( 2784): Lifecycle onStateChanged event=ON_PAUSE
+12-20 23:22:49.715 I/NT-AIWidgetAIWidgetController( 2784): Lifecycle onStateChanged event=ON_PAUSE
+12-20 23:22:49.716 W/SplitSelectStateCtor( 2784): Missing session instanceIds
+12-20 23:22:49.716 I/NT-TopTaskTracker( 2784): Call back onTaskMovedToFront taskId = 946
+12-20 23:22:49.716 I/NT-AppEventTracker( 2784): Begin non-home task duration timing:TaskDuration(taskId=946, pkgName=com.nijoush.app, userId=UserHandle{0}, beginTime=1797789169716, endTime=0, windowType=1, duration=0, state=2)
+12-20 23:22:49.717 I/PowerHalWrapper( 1976): amsBoostProcessCreate package:com.nijoush.app 
+12-20 23:22:49.717 W/BoostModuleDispatcher( 2413): Not found identify scenario.
+12-20 23:22:49.718 W/BoostModuleDispatcher( 2413): Not found identify scenario.
+12-20 23:22:49.718 I/libPowerHal( 1395): [perfLockRel] hdl:342443, idx:6
+12-20 23:22:49.719 I/libPowerHal( 1395): [perfLockAcq] idx:4 hdl:342445 hint:21 pid:1395 tid:1395 duration:10000 lock_user:vendor.mediatek => ret_hdl:342445
+12-20 23:22:49.719 I/libPowerHal( 1395): [setClusterFreq] MTKPOWER_HINT_PROCESS_CREATE set cpufreq[0] min:2000000 max:-1 cpufreq[1] min:2500000 max:-1 
+12-20 23:22:49.719 I/libPowerHal( 1395): [perfLockRel] hdl:342435, idx:-1
+12-20 23:22:49.721 W/WindowManager( 1976): Changing focus from Window{3faae45 u0 com.nothing.launcher/com.android.searchlauncher.SearchLauncher} to null displayId=0 Callers=com.android.server.wm.RootWindowContainer.updateFocusedWindowLocked:494 com.android.server.wm.WindowManagerService.updateFocusedWindowLocked:6826 com.android.server.wm.WindowManagerService.relayoutWindow:2790 com.android.server.wm.Session.relayout:288 
+12-20 23:22:49.726 I/BpBinder( 1430): onLastStrongRef automatically unlinking death recipients: 
+12-20 23:22:49.730 I/ActivityManager( 1976): Start proc 12001:com.nijoush.app/u0a438 for top-activity {com.nijoush.app/com.nijoush.app.MainActivity}
+12-20 23:22:49.731 I/START_DEBUG( 1976): send START_TIMEOUT message    ProcessRecord :ProcessRecord{69e3157 12001:com.nijoush.app/u0a438}
+12-20 23:22:49.731 I/ActivityManager( 1976): ProcessObserver broadcast disabled
+12-20 23:22:49.739 I/NT-TopTaskTracker( 2784): Call back onTaskMovedToFront taskId = 946
+12-20 23:22:49.741 I/com.nijoush.app(12001): Using generational CollectorTypeCMC GC.
+12-20 23:22:49.479 I/        (10512): [name:spm&][SPM] mcusys was not off
+12-20 23:22:49.479 I/        (10512): [name:spm&] Pending Wakeup Sources: WLAN timeout ccci_0_200 ccmni_md1 NT_CHG_WAKE 11201000.usb0 disp_crtc0_wakelock
+12-20 23:22:49.751 I/START_DEBUG( 1976): send BINDTIMEOUT    ProcessRecord :ProcessRecord{69e3157 12001:com.nijoush.app/u0a438}
+12-20 23:22:49.751 I/START_DEBUG( 1976): remove START_TIMEOUT finish    ProcessRecord :ProcessRecord{69e3157 12001:com.nijoush.app/u0a438}
+12-20 23:22:49.769 I/mtkpower@impl( 1395): [setMode] type:6, enabled:1
+12-20 23:22:49.769 E/mtkpower@impl( 1395): [setMode] unknown type
+12-20 23:22:49.771 I/com.nijoush.app(12001): AssetManager2(0xb40000786a06b118) locale list changing from [] to [en-IN]
+12-20 23:22:49.778 I/DMABUFHEAPS(12001): Using DMA-BUF heap named: mtk_mm
+12-20 23:22:49.520 E/SELinux (  502): avc:  denied  { find } for pid=12001 uid=10438 name=vendor.mediatek.hardware.mbrain.IMBrain/default scontext=u:r:untrusted_app:s0:c182,c257,c512,c768 tcontext=u:object_r:mtk_hal_mbrain_service:s0 tclass=service_manager permissive=0
+12-20 23:22:49.788 W/HWUI    (12001): Image decoding logging dropped!
+12-20 23:22:49.794 E/ashmem  (12001): Pinning is deprecated since Android Q. Please use trim or other methods.
+12-20 23:22:49.797 I/com.nijoush.app(12001): AssetManager2(0xb40000786a06d9b8) locale list changing from [] to [en-IN]
+12-20 23:22:49.799 I/TextToSpeech(12001): Sucessfully bound to com.google.android.tts
+12-20 23:22:49.800 I/START_DEBUG( 1976): remove BIND_TIMEOUT finish    ProcessRecord :ProcessRecord{69e3157 12001:com.nijoush.app/u0a438}
+12-20 23:22:49.800 I/TextToSpeech(12001): Connected to TTS engine
+12-20 23:22:49.802 I/PowerHalWrapper( 1976): amsBoostNotify pid:12001,activity:com.nijoush.app.MainActivity, package:com.nijoush.app, mProcessCreatePackcom.nijoush.app 
+12-20 23:22:49.802 I/PowerHalWrapper( 1976): state: 1 
+12-20 23:22:49.802 I/mtkpower_client( 1976): [PowerHal_Wrap_notifyAppState] com.nijoush.app/com.nijoush.app.MainActivity pid=12001 activityId:16594769 state:1
+12-20 23:22:49.802 I/IPCThreadState( 1387): oneway function results for code 2 on binder at 0xb40000748ce75ff0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-20 23:22:49.802 I/vendor.mediatek.hardware.mtkpower_applist-service.mediatek( 1387): packName: com.nijoush.app actName: com.nijoush.app.MainActivity pid: 12001 uid: 10438 state: 1
+12-20 23:22:49.802 I/MTK_APPList( 1387): [notifyAPPstate] com.nijoush.app/com.nijoush.app.MainActivity, pid=12001, uid=10438, state:RESUMED, fps:-1, win:0
+12-20 23:22:49.802 I/MTK_APPList( 1387): [notifyAPPstate] multi_resumed_app_count: 1
+12-20 23:22:49.802 I/MTK_APPList( 1387): [notifyAPPstate] multi_resumed_app_info[0] com.nijoush.app/com.nijoush.app.MainActivity, pid:12001, fps:-1, isMultiWindow:0
+12-20 23:22:49.802 I/MTK_APPList( 1387): [getForegroundAPPCount] 1
+12-20 23:22:49.802 I/MTK_APPList( 1387): [notifyAPPstate] foreground:com.nijoush.app, pid:12001, uid:10438
+12-20 23:22:49.802 I/MTK_APPList( 1387): [notifyNetdUID] 10438
+12-20 23:22:49.803 I/MTK_APPList( 1387): [notifyPID] 12001
+12-20 23:22:49.803 I/PowerHalWrapper( 1976): amsBoostNotify AMS_BOOST_PROCESS_CREATE_BOOST:true 
+12-20 23:22:49.803 I/libPowerHal( 1395): [perfSetSysInfo] pid type:24, 12001
+12-20 23:22:49.804 I/MTK_APPList( 1387): [notifyAPPstate] pc:0, com.nothing.launcher => com.nijoush.app
+12-20 23:22:49.804 E/MBrainLocalService( 1976): notifyAppSwitch failed
+12-20 23:22:49.539 E/SELinux (  502): avc:  denied  { find } for pid=1976 uid=1000 name=vendor.mediatek.hardware.gpuserv.IGpuService/default scontext=u:r:system_server:s0 tcontext=u:object_r:mtk_hal_gpuserv_service:s0 tclass=service_manager permissive=0
+12-20 23:22:49.811 I/PowerHalWrapper(12001): PowerHalWrapper.getInstance 
+12-20 23:22:49.812 I/PowerHalWrapper(12001): PowerHalWrapper.getInstance 
+12-20 23:22:49.812 I/M-ProMotion(12001): M-ProMotion is disabled
+12-20 23:22:49.816 I/DisplayManager(12001): Choreographer implicitly registered for the refresh rate.
+12-20 23:22:49.817 I/com.nijoush.app(12001): AssetManager2(0xb40000786a070898) locale list changing from [] to [en-IN]
+12-20 23:22:49.817 I/cqdx    (31459): onPause
+12-20 23:22:49.818 W/HWUI    (12001): Image decoding logging dropped!
+12-20 23:22:49.819 I/cpvm    (31459): onPause
+12-20 23:22:49.819 W/ejwt    (31459): measuring already stopped.
+12-20 23:22:49.558 I/[wlan][28338]kalPerMonUpdate(28338): (SW4 INFO) <1003ms> Tput: 74944(0.073mbps) [0:0:0:0][4607:9:4790:29][0:0:0:0][0:0:0:0] Pending:1/4096 [0:0:0:0][1:0:0:0][0:0:0:0][0:0:0:0] LQ[0:0:0] idle:0 lv:0 th:5 fg:0x9 TxCpu[208691,67158,123050,90643,246,218,277,238] RxCpu[0,0,0,0,0,0,0,0] TxDp[ST:BS:FO:QM:DP]:30:0:0:0:5067 Tx[SQ:TI:TM:TDD:TDM:TIC:TFP]:0:490487:490521:0:0:0:490520 MgmtSub[0:1:0:1:0:0:0:0:0:0:0:3:1:0:0:0]
+12-20 23:22:49.558 I/[wlan][28339]halDumpMsduReportStats(28339): (HAL INFO) TX_Delay D:[1:5:10:20]=[7:2:0:0:0#0] C:[10:20:50:80]=[8:0:0:0:0#0] M:[5:10:20:50]=[8:0:0:0:0#0] A:[5:10:20:50]=[0:0:0:0:0#0] F:[10:20:50:80]=[0:0:0:0:0#0] Txfail:0
+12-20 23:22:49.558 I/[wlan][28338]kalPerMonUpdate(28338): (SW4 INFO) ndevdrp:[0:0:0:10][0:0:0:0] NAPI[534495,0,0,0,0,0,0,0,0,0,18446743798831644672] RxReorder[0:0:0:0] RxPending[0:0:0:0] RfbTrack[0:60:10:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0] drv[RM,IL,RI,PA,PF,DU,DA,RT,RM,RW,RA,RB,DT,NS,IB,HS,LS,DD,ME,BD,NI,DR,TE,PE,CE,DN,FE,DE,IE,TME,CM,FB,ID,FD,NL]:711243,0,658433,659467,1034,1034,0,658690,665720159544,442823,214872,696,299,0,0,0,0,299,0,0,0,0,0,0,0,299,0,0,0,0,0,0,0,0,0
+12-20 23:22:49.558 I/[wlan][28339]halDumpHifStats(28339): (HAL INFO) I[0 / 534495 1 0 1 0x0 0x0 0] T[9980 9980 9980 / 491525 491525 491213 491524] R[658732 / 319787] T_Q:T_R[0:251 0:0 0:0 0:0 0:61 0:0 0:0 0:0]  R_R:R_N[0:0 0:0 0:0 0:0] Msdu:F[8189/8192]P[0]D[0] Tok[1/4096] Rfb[4150/0/0/0/0/0/0/0/4150] txreg[291232] rxreg[624450]
+12-20 23:22:49.825 I/hwservicemanager(  503): getTransport: Cannot find entry android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default in either framework or device VINTF manifest.
+12-20 23:22:49.563 I/[wlan][28338]asicConnac2xFillCmdTxdInfo(28338): (TX INFO) TX CMD: ID[0x7E] SEQ[30] SET[1] LEN[376]
+12-20 23:22:49.563 I/[wlan][28338]wlanLinkQualityMonitor(28338): (SW4 ERROR) not yet connected
+12-20 23:22:49.563 I/[wlan][28339]soc7_0_DumpWfsyscpupcr(28339): (HAL INFO) wm pc=445222.700129/0xf038adbe;445222.700171/0xf038c036;445222.700174/0xf038c99c;445222.700178/0xf041278e;445222.700181/0xf0412d8e;
+12-20 23:22:49.563 I/[wlan][28339]soc7_0_DumpWfsyscpupcr(28339): (HAL INFO) wm lp=445222.700129/0xf0411d2c;445222.700171/0xf038c978;445222.700174/0xf041276c;445222.700178/0xf0412792;445222.700181/0xf0412792;
+12-20 23:22:49.837 I/ContentCaptureHelper(12001): Setting logging level to OFF
+12-20 23:22:49.574 E/SELinux (  502): avc:  denied  { find } for pid=12001 uid=10438 name=vendor.mediatek.hardware.mbrain.IMBrain/default scontext=u:r:untrusted_app:s0:c182,c257,c512,c768 tcontext=u:object_r:mtk_hal_mbrain_service:s0 tclass=service_manager permissive=0
+12-20 23:22:49.841 W/HWUI    (12001): Image decoding logging dropped!
+12-20 23:22:49.843 I/PowerHalWrapper(12001): PowerHalWrapper.getInstance 
+12-20 23:22:49.843 I/SurfaceFactory(12001): [static] sSurfaceFactory = com.mediatek.view.impl.SurfaceFactoryImpl@cd8a868
+12-20 23:22:49.846 E/HWUI    (12001): attachRenderThreadToJvm
+12-20 23:22:49.846 E/HWUI    (12001): AM IS NOT NULL!
+12-20 23:22:49.846 E/HWUI    (12001): attachRenderThreadToJvm
+12-20 23:22:49.846 E/HWUI    (12001): AM IS NOT NULL!
+12-20 23:22:49.849 W/ServiceManagerCppClient(12001): Failed to get isDeclared for mapper/mediatek: Status(-1, EX_SECURITY): 'SELinux denied for service.'
+12-20 23:22:49.849 E/Gralloc5(12001): Failed to load mapper.mediatek.so
+12-20 23:22:49.850 I/hwservicemanager(  503): getTransport: Cannot find entry android.hardware.graphics.allocator@4.0::IAllocator/default in either framework or device VINTF manifest.
+12-20 23:22:49.583 I/servicemanager(  502): Caller(pid=12001,uid=10438,sid=u:r:untrusted_app:s0:c182,c257,c512,c768) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-20 23:22:49.584 I/servicemanager(  502): Caller(pid=12001,uid=10438,sid=u:r:untrusted_app:s0:c182,c257,c512,c768) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-20 23:22:49.584 E/SELinux (  502): avc:  denied  { find } for pid=12001 uid=10438 name=mapper/mediatek scontext=u:r:untrusted_app:s0:c182,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+12-20 23:22:49.587 I/servicemanager(  502): Caller(pid=12001,uid=10438,sid=u:r:untrusted_app:s0:c182,c257,c512,c768) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-20 23:22:49.866 W/HWUI    (12001): Image decoding logging dropped!
+12-20 23:22:49.885 W/HWUI    (12001): Image decoding logging dropped!
+12-20 23:22:49.888 I/GoogleTTSServiceImpl( 6283): currentLocale = en-IN
+12-20 23:22:49.889 I/GoogleTTSServiceImpl( 6283): For default lang en-in is name en-IN-language (en-in-x-enc-server)
+12-20 23:22:49.889 I/TextToSpeech(12001): Setting up the connection to TTS engine...
+12-20 23:22:49.628 I/instant_current(  318): cic_idx:0
+12-20 23:22:49.925 W/WindowManager( 1976): Changing focus from null to Window{73e4c92 u0 com.nijoush.app/com.nijoush.app.MainActivity} displayId=0 Callers=com.android.server.wm.RootWindowContainer.updateFocusedWindowLocked:494 com.android.server.wm.WindowManagerService.updateFocusedWindowLocked:6826 com.android.server.wm.WindowManagerService.relayoutWindow:2790 com.android.server.wm.Session.relayout:288 
+12-20 23:22:49.926 I/WindowManager( 1976): Relayout Window{73e4c92 u0 com.nijoush.app/com.nijoush.app.MainActivity}: oldVis=4 newVis=0 focusMayChange = true requestedWidth = 1080 requestedHeight = 2392 outFrames = ClientWindowFrames{frame=[0,0][1080,2392] display=[0,0][1080,2392] parentFrame=[0,0][0,0]} outSurfaceControl = Surface(name=com.nijoush.app/com.nijoush.app.MainActivity)/@0x5bccdb7
+12-20 23:22:49.928 E/com.nijoush.app(12001): [perfctl] 12001 12001 FPSGO ver:7
+12-20 23:22:49.928 E/com.nijoush.app(12001): [perfctl] 1 1 1 0
+12-20 23:22:49.931 I/mali_platform_hal( 1369): useCompressionGles pid=12001, procName=com.nijoush.app, 0
+12-20 23:22:49.944 I/SurfaceFlinger( 1430): onHandleDestroyed: layerId=165226, name=Surface(name=859a17d StatusBar)/@0x85b1d10 - animation-leash of insets_animation#165226
+12-20 23:22:49.945 I/SurfaceFlinger( 1430): onHandleDestroyed: layerId=165227, name=Surface(name=fc5efa6 Taskbar)/@0x990c38a - animation-leash of insets_animation#165227
+12-20 23:22:49.946 I/SurfaceFlinger( 1430): onHandleDestroyed: layerId=165213, name=Surface(name=859a17d StatusBar)/@0x85b1d10 - animation-leash of insets_animation#165213
+12-20 23:22:49.946 I/SurfaceFlinger( 1430): onHandleDestroyed: layerId=165214, name=Surface(name=fc5efa6 Taskbar)/@0x990c38a - animation-leash of insets_animation#165214
+12-20 23:22:49.952 I/touch_boost( 1496): enable=1, boost_up=0, boost_down=1, render_deboost=0, active_time=100, duration=120, idleprefer(TA,FG)=(0,0), util(TA,FG)=(0,0), freq(c0,c1,c2)=(1800000,900000,0)
+12-20 23:22:49.952 I/mtkpower_client( 1496): perf_lock_acq, hdl:0, dur:120, num:14, pid:1496, tid:1496
+12-20 23:22:49.954 I/mtkpower_client( 1496): ret_hdl:342446
+12-20 23:22:49.954 I/touch_boost( 1496): set_top_grp_aware
+12-20 23:22:49.954 I/mtkpower_client( 1496): perf_lock_acq, hdl:342438, dur:2000, num:4, pid:1496, tid:1496
+12-20 23:22:49.955 I/libPowerHal( 1395): [perfLockAcq] idx:5 hdl:342446 hint:-1 pid:1496 tid:1496 duration:120 lock_user:touch_boost => ret_hdl:342446
+12-20 23:22:49.955 I/libPowerHal( 1395): [setClusterFreq] touch_boost set cpufreq[0] min:1800000 max:-1 cpufreq[1] min:900000 max:-1 
+12-20 23:22:49.955 I/libPowerHal( 1395): [PE] touch_boost update cmd:1404100, param:0
+12-20 23:22:49.955 I/libPowerHal( 1395): [PE] touch_boost update cmd:1404300, param:0
+12-20 23:22:49.955 I/libPowerHal( 1395): [PE] touch_boost update cmd:1408100, param:0
+12-20 23:22:49.958 I/libPowerHal( 1395): [perfLockAcq] idx:2 hdl:342438 hint:-1 pid:1496 tid:1496 duration:2000 lock_user:touch_boost => ret_hdl:342438
+12-20 23:22:49.958 I/libPowerHal( 1395): [PU] scn:2, update
+12-20 23:22:49.958 I/mtkpower_client( 1496): ret_hdl:342438
+12-20 23:22:49.968 I/InputDispatcher( 1976): No new touched window at (584.5, 1038.6) in display 0
+12-20 23:22:49.712 I/physical-memory-group-manager mgm(12030): switch rank0->1 (1831) order=0 nr_rank={0,8235}
+12-20 23:22:50.009 I/BufferQueueProducer( 1430): [StatusBar#88](this:0xb400007acc631c68,id:-1,api:0,p:-1,c:1430) queueBuffer: fps=20.88 dur=1005.69 max=810.01 min=7.99
+12-20 23:22:49.756 I/physical-memory-group-manager mgm(12030): switch rank1->0 (1832) order=0 nr_rank={8184,0}
+12-20 23:22:50.028 I/mtkpower@impl( 1395): [setMode] type:6, enabled:0
+12-20 23:22:50.029 E/mtkpower@impl( 1395): [setMode] unknown type
+12-20 23:22:50.031 I/SurfaceFlinger( 1430): setDesiredDisplayModeSpecs: calling_process=system_server
+12-20 23:22:50.031 I/SurfaceFlinger( 1430): setDesiredDisplayModeSpecs: policy={defaultModeId=1, allowGroupSwitching=false, primaryRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 90.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 90.00 Hz]} idleScreenConfig=nullptr}
+12-20 23:22:50.031 I/RefreshRateSelector( 1430): Display 4627039422300187648 policy changed
+12-20 23:22:50.031 I/RefreshRateSelector( 1430): Previous: {defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 120.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 120.00 Hz]} idleScreenConfig=nullptr}
+12-20 23:22:50.031 I/RefreshRateSelector( 1430): Current:  DisplayManagerPolicy{defaultModeId=1, allowGroupSwitching=false, primaryRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 90.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 90.00 Hz]} idleScreenConfig=nullptr}
+12-20 23:22:50.031 I/RefreshRateSelector( 1430): 1 mode changes were performed under the previous policy
+12-20 23:22:50.031 E/SurfaceFlinger( 1430): MtkDuration override mode is disabled
+12-20 23:22:50.031 I/PowerHalWrapper( 1430): updateFps(): 90
+12-20 23:22:50.033 I/GrallocExtra(12001): gralloc_extra_query:is_SW3D 0
+12-20 23:22:50.036 I/SurfaceFlinger( 1430): onHandleDestroyed: layerId=165215, name=3b11c67 ActivityRecordInputSink com.nothing.launcher/com.android.searchlauncher.SearchLauncher#165215
+12-20 23:22:50.036 I/SurfaceFlinger( 1430): onHandleDestroyed: layerId=165222, name=Transition Root: Task=946#165222
+12-20 23:22:50.037 I/hwcomposer( 1360): [HWCDisplay] (0) setActiveConfigWithConstraints config:1  
+12-20 23:22:50.037 I/hwcomposer( 1360): [HWCDisplay] setActiveConfigWithConstraints(), now 445223174177844, diff 384000, estimated_applied_time 16666666 queued_size:1  
+12-20 23:22:50.038 I/hwcomposer( 1360): [DBQ] (q2:0xb400007598670aa0) Buffer queue is destroyed, m_id(44791)  
+12-20 23:22:50.038 I/hwcomposer( 1360): [DBQ] (q2:0xb400007598670aa0) ~DisplayBufferQueue(), m_id(44791), release buf  
+12-20 23:22:50.038 I/hwcomposer( 1360): [DBQ] (q2:0xb400007598670aa0) Free Slot(0), handle=0xb4000076086709b0, 10333440 -> 0  
+12-20 23:22:50.042 I/PowerHalWrapper( 1430): updateFps(): 90
+12-20 23:22:50.042 I/PowerHalWrapper( 1430): mEnableMultiDisplayMode enable=0 fps=90
+12-20 23:22:50.042 I/mtkpower_client( 1430): PowerHal_Wrap_EnableMultiDisplayMode, enable:0 fps:90 CurMultiDisplayMode:-1
+12-20 23:22:50.044 I/PowerHalWrapper( 1430): updateFps(): 90
+12-20 23:22:50.046 W/hwcomposer( 1360): [DRMDEV] paramIsSame(), id 44792, w 1080/1080, h 2392/2392, pitch 1088/1088, format 0x1/0x2, secure 0/0  
+12-20 23:22:50.046 I/ActivityTaskManager( 1976): Displayed com.nijoush.app/.MainActivity for user 0: +353ms
+12-20 23:22:50.047 I/DisplayDeviceRepository( 1976): Display device changed render timings: "Built-in Screen", renderFrameRate=90.0, presentationDeadlineNanos=14100000, appVsyncOffsetNanos=5633333, frameRateOverrides=[]
+12-20 23:22:50.053 I/GoogleTTSServiceImpl( 6283): currentLocale = en-IN
+12-20 23:22:49.789 I/        ( 1740): [DISP]mtk_drm_crtc_mode_check++ from 0 to 1
+12-20 23:22:49.789 I/        ( 1740): [DISP]mtk_crtc_disp_mode_switch_begin++ from 0 to 1
+12-20 23:22:49.789 I/        ( 1740): [DISP]mtk_crtc_disp_mode_switch_begin++ from 120 to 90
+12-20 23:22:49.789 I/[DISP][fps]( 1740): drm_invoke_fps_chg_callbacks,new_fps =90
+12-20 23:22:49.789 I/        (  253): [DISP]mtk_drm_mode_switch_thread++
+12-20 23:22:49.789 I/        ( 1740): [DISP]mtk_crtc_disp_mode_switch_begin--
+12-20 23:22:49.790 I/        (  253): [DISP]mtk_drm_mode_switch_thread--
+12-20 23:22:50.055 I/GoogleTTSServiceImpl( 6283): currentLocale = en-IN
+12-20 23:22:50.056 I/GoogleTTSServiceImpl( 6283): For default lang en-in is name en-IN-language (en-in-x-enc-server)
+12-20 23:22:50.058 I/GoogleTTSServiceImpl( 6283): currentLocale = en-IN
+12-20 23:22:50.061 I/LocalSynthesizer( 6283): Attempting to load synthesizer for voice: en-in-x-cxx-seanet-embedded
+12-20 23:22:50.061 I/LocalSynthesizer( 6283): Voice en-in-x-cxx-seanet-embedded is already supported by loaded synthesizer en-in-x-multi.
+12-20 23:22:50.061 I/ComposerWrapperImpl( 6283): Skipping initialization, can already run voice en-in-x-cxx-seanet-embedded.
+12-20 23:22:50.062 I/hwcomposer( 1360): [HWCDisplay] updateAppliedConfigState: applied config complete[idx:19423, config:1]  
+12-20 23:22:50.070 I/touch_boost( 1496): enable=0, boost_up=0, boost_down=1, render_deboost=0, active_time=100, duration=120, idleprefer(TA,FG)=(0,0), util(TA,FG)=(0,0), freq(c0,c1,c2)=(1800000,900000,0)
+12-20 23:22:50.071 I/mtkpower_client( 1496): perf_lock_rel, hdl:342446, tid:1496
+12-20 23:22:50.071 I/touch_boost( 1496): set_top_grp_aware
+12-20 23:22:50.071 I/mtkpower_client( 1496): perf_lock_acq, hdl:342438, dur:2000, num:4, pid:1496, tid:1496
+12-20 23:22:50.071 I/libPowerHal( 1395): [perfLockRel] hdl:342446, idx:5
+12-20 23:22:50.071 I/libPowerHal( 1395): [PD] touch_boost update cmd:1404100 param:0
+12-20 23:22:50.071 I/libPowerHal( 1395): [PD] touch_boost update cmd:1404300 param:0
+12-20 23:22:50.071 I/libPowerHal( 1395): [PD] touch_boost update cmd:1408100 param:0
+12-20 23:22:50.072 I/libPowerHal( 1395): [perfLockAcq] idx:2 hdl:342438 hint:-1 pid:1496 tid:1496 duration:2000 lock_user:touch_boost => ret_hdl:342438
+12-20 23:22:50.072 I/libPowerHal( 1395): [PU] scn:2, update
+12-20 23:22:50.074 I/mtkpower_client( 1496): ret_hdl:342438
+12-20 23:22:50.087 W/hwcomposer( 1360): [DRMDEV] paramIsSame(), id 44792, w 1080/1080, h 2392/2392, pitch 1088/1088, format 0x2/0x1, secure 0/0  
+12-20 23:22:50.089 I/NijoushTTS(12001): Available en-IN voices: [en-in-x-ene-network(q=400,net=true), en-in-x-enc-network(q=400,net=true), en-in-x-enc-local(q=400,net=false), en-in-x-end-local(q=400,net=false), en-in-x-ena-network(q=400,net=true), en-in-x-end-network(q=400,net=true), en-in-x-ene-local(q=400,net=false), en-in-x-ena-local(q=400,net=false), en-IN-language(q=400,net=false)]
+12-20 23:22:50.090 I/GoogleTTSServiceImpl( 6283): onIsValidVoiceName(en-in-x-enc-local): SUCCESS
+12-20 23:22:50.090 I/NijoushTTS(12001): Selected unified Nijoush en-IN voice: en-in-x-enc-local
+12-20 23:22:50.091 I/LocalSynthesizer( 6283): Attempting to load synthesizer for voice: en-in-x-enc-seanet-embedded
+12-20 23:22:50.091 I/LocalSynthesizer( 6283): Voice en-in-x-enc-seanet-embedded is already supported by loaded synthesizer en-in-x-multi.
+12-20 23:22:50.091 I/ComposerWrapperImpl( 6283): Skipping initialization, can already run voice en-in-x-enc-seanet-embedded.
+12-20 23:22:50.099 I/ImeTracker( 1976): com.nijoush.app:5fbcf3cf: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-20 23:22:50.099 I/SubtypeOperator( 3412): SubtypeOperator$1.onUnbindInput():64 
+12-20 23:22:50.100 I/ImeTracker(12001): com.nijoush.app:5fbcf3cf: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-20 23:22:50.101 I/mtkpower@impl( 1395): [setMode] type:5, enabled:0
+12-20 23:22:50.101 I/libPowerHal( 1395): [perfLockRel] hdl:342444, idx:3
+12-20 23:22:50.101 I/PowerHalWrapper( 1976): amsBoostNotify pid:2784,activity:com.android.searchlauncher.SearchLauncher, package:com.nothing.launcher, mProcessCreatePackcom.nijoush.app 
+12-20 23:22:50.101 I/PowerHalWrapper( 1976): state: 0 
+12-20 23:22:50.102 I/SubtypeOperator( 3412): SubtypeOperator$1.onBindInput():53 
+12-20 23:22:50.102 I/mtkpower_client( 1976): [PowerHal_Wrap_notifyAppState] com.nothing.launcher/com.android.searchlauncher.SearchLauncher pid=2784 activityId:129673748 state:0
+12-20 23:22:50.102 I/IPCThreadState( 1387): oneway function results for code 2 on binder at 0xb40000748ce75ff0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-20 23:22:50.102 I/vendor.mediatek.hardware.mtkpower_applist-service.mediatek( 1387): packName: com.nothing.launcher actName: com.android.searchlauncher.SearchLauncher pid: 2784 uid: 10197 state: 0
+12-20 23:22:50.102 I/MTK_APPList( 1387): [notifyAPPstate] com.nothing.launcher/com.android.searchlauncher.SearchLauncher, pid=2784, uid=10197, state:PAUSED, fps:-1, win:0
+12-20 23:22:50.102 I/MTK_APPList( 1387): [notifyAPPstate] multi_resumed_app_count: 1
+12-20 23:22:50.102 I/MTK_APPList( 1387): [notifyAPPstate] multi_resumed_app_info[0] com.nijoush.app/com.nijoush.app.MainActivity, pid:12001, fps:-1, isMultiWindow:0
+12-20 23:22:50.102 I/MTK_APPList( 1387): [getForegroundAPPCount] 1
+12-20 23:22:50.102 I/MTK_APPList( 1387): [notifyNetdUID] 10438
+12-20 23:22:50.102 I/MTK_APPList( 1387): [notifyPID] 12001
+12-20 23:22:50.102 I/libPowerHal( 1395): [perfSetSysInfo] pid type:24, 12001
+12-20 23:22:50.103 I/PowerHalWrapper( 1976): amsBoostNotify AMS_BOOST_PROCESS_CREATE_BOOST:true 
+12-20 23:22:50.103 I/PowerHalWrapper( 1976): amsBoostStop AMS_BOOST_PACK_SWITCH:false, AMS_BOOST_ACT_SWITCH:false, AMS_BOOST_PROCESS_CREATE:true, AMS_BOOST_PROCESS_CREATE_FOR_GAME:false, AMS_BOOST_HOT_LAUNCH:false 
+12-20 23:22:50.103 I/libPowerHal( 1395): [mtkPowerHint] hint:21, hold:6000, ext:30, ext_hold:30000
+12-20 23:22:50.103 I/NT-AIWidgetAIWidgetInputMonitor( 2784): Lifecycle onStateChanged event=ON_STOP
+12-20 23:22:50.103 I/NT-AIWidgetAIWidgetController( 2784): Lifecycle onStateChanged event=ON_STOP
+12-20 23:22:50.104 I/NT-AsyncServiceBinder( 2784): Release service for = com.nothing.search.searchui current binder = l6.d@4438d4f
+12-20 23:22:50.104 I/libPowerHal( 1395): [perfLockAcq] idx:3 hdl:342447 hint:21 pid:1395 tid:1395 duration:6000 lock_user:vendor.mediatek => ret_hdl:342447
+12-20 23:22:50.104 I/libPowerHal( 1395): [setClusterFreq] MTKPOWER_HINT_PROCESS_CREATE set cpufreq[0] min:2000000 max:-1 cpufreq[1] min:2500000 max:-1 
+12-20 23:22:49.839 E/SELinux (  502): avc:  denied  { find } for pid=1976 uid=1000 name=vendor.mediatek.hardware.gpuserv.IGpuService/default scontext=u:r:system_server:s0 tcontext=u:object_r:mtk_hal_gpuserv_service:s0 tclass=service_manager permissive=0
+12-20 23:22:50.104 I/libPowerHal( 1395): [perfLockRel] hdl:342445, idx:4
+12-20 23:22:50.104 I/libPowerHal( 1395): [perfLockAcq] idx:5 hdl:342448 hint:30 pid:1395 tid:1395 duration:30000 lock_user:vendor.mediatek => ret_hdl:342448
+12-20 23:22:50.105 I/AutofillManager( 2784): onInvisibleForAutofill(): expiringResponse
+12-20 23:22:50.105 W/NT-NTLauncher( 2784): onTrimMemory: level = 20
+12-20 23:22:50.108 I/GoogleInputMethodService( 3412): GoogleInputMethodService.onFinishInput():2477 
+12-20 23:22:50.109 I/cqdx    (31459): onStop
+12-20 23:22:50.109 I/NT-LifecycleHelper( 2784): onActivitySaveInstanceState set Lifecycle.State.CREATED
+12-20 23:22:50.109 I/Module  ( 3412): DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 0, locked = false
+12-20 23:22:50.114 I/NTWidget-Client( 3397): Receive method call: actionRefresh, widgetId = 130
+12-20 23:22:50.114 I/GoogleInputMethodService( 3412): GoogleInputMethodService.onStartInput():1614 onStartInput(EditorInfo{EditorInfo{packageName=com.nijoush.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[], initialToolType=0}}, false)
+12-20 23:22:50.114 I/netd    ( 1336): tetherGetStats() -> {[TetherStatsParcel{iface: ccmni1, rxBytes: 4964390, rxPackets: 44388, txBytes: 92918727, txPackets: 235723, ifIndex: 0}, TetherStatsParcel{iface: ccmni2, rxBytes: 723288, rxPackets: 9942, txBytes: 12828837, txPackets: 36751, ifIndex: 0}, TetherStatsParcel{iface: ccmni3, rxBytes: 16710456, rxPackets: 62451, txBytes: 73469736, txPackets: 225834, ifIndex: 0}]} <1.26ms>
+12-20 23:22:50.114 I/LatinInputMethodServiceBase( 3412): LatinInputMethodServiceBase.updateInputViewCoverNavigation():364 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-20 23:22:50.114 I/NTWidget-Client( 3397): Call handleCardRefresh, target method = onHostViewStopped
+12-20 23:22:50.115 I/HardKeyTracker( 3412): HardKeyTracker.unregisterKeySequence():259 Unregister key sequence qxb{labelResId=2132020435, callback=ggc@5aa8956, lastModifier=2, keyCodes=[56], actions=[0]}
+12-20 23:22:50.115 I/HardKeyTracker( 3412): HardKeyTracker.unregisterKeySequence():259 Unregister key sequence qxb{labelResId=2132020435, callback=ggc@df8ddd7, lastModifier=0, keyCodes=[317], actions=[0]}
+12-20 23:22:50.115 I/HardKeyTracker( 3412): HardKeyTracker.registerKeySequence():201 Register key sequence qxb{labelResId=2132020435, callback=ggc@47069ad, lastModifier=2, keyCodes=[56], actions=[0]}
+12-20 23:22:50.116 I/NTWidget-Client( 3397): Receive method call: actionRefresh, widgetId = 115
+12-20 23:22:50.116 I/HardKeyTracker( 3412): HardKeyTracker.registerKeySequence():201 Register key sequence qxb{labelResId=2132020435, callback=ggc@cdde4e2, lastModifier=0, keyCodes=[317], actions=[0]}
+12-20 23:22:50.116 I/NTWidget-Client( 3397): Call handleCardRefresh, target method = onHostViewStopped
+12-20 23:22:50.114 I/NTWidget-Client( 8505): Receive method call: actionRefresh, widgetId = 109
+12-20 23:22:50.116 I/NTWidget-QuotesCardProvider( 8505): Widget onHostViewStopped: 109
+12-20 23:22:50.116 I/NTWidget-CardWidgetService( 3440): getWidgetOptions, widgetId = 109
+12-20 23:22:50.118 I/NTWidget-Service( 3440): CardServiceCenter Provider receive call: partUpdateWidget, 109, Bundle[mParcelledData.dataSize=5460],callingPackage = com.nothing.communitywidgets
+12-20 23:22:50.118 I/NTWidget-Client( 8505): Call handleCardRefresh, target method = onHostViewStopped
+12-20 23:22:50.123 I/ImeTracker( 1976): system_server:90da9fd8: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-20 23:22:50.125 I/NTWidget-Host( 2784): Receive callback viewDataChanged. widgetId = 109
+12-20 23:22:50.125 I/NTWidget-Host( 2784): Receive callback viewDataChanged. widgetId = 109
+12-20 23:22:50.126 I/ImeTracker( 1976): system_server:90da9fd8: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-20 23:22:50.126 I/Module  ( 3412): DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 1, locked = false
+12-20 23:22:50.132 I/cpvm    (31459): onStop
+12-20 23:22:50.146 I/SurfaceFlinger( 1430): onHandleDestroyed: layerId=165216, name=Surface(name=db4733d InputMethod)/@0xa70347e - animation-leash of insets_animation#165216
+12-20 23:22:49.907 I/[wlan][28338]qmFlushTimeoutReorderBubble(28338): (QM INFO) QM:(Bub Timeout) 0:0 Bub(1)[1250]{1250,1313} -> Bub(0)[1250]{1268,1331}
+12-20 23:22:50.174 E/Tethering( 2583): [BpfCoordinator] ERROR Could not insert entry (iif: 107, dstMac: 9e:06:80:77:15:23, l4proto: 6, src4: /10.139.141.71, dst4: /150.171.27.11, srcPort: 51220, dstPort: 443, oif: 15, ethDstMac: 00:00:00:00:00:00, ethSrcMac: 00:00:00:00:00:00, ethProto: 2048, pmtu: 1500, src46: /10.132.244.158, dst46: /150.171.27.11, srcPort: 51220, dstPort: 443, lastUsed: 0): android.system.ErrnoException: nativeWriteToMapEntry failed: E2BIG (Argument list too long)
+12-20 23:22:50.176 E/Tethering( 2583): [BpfCoordinator] ERROR Could not insert entry (iif: 15, dstMac: 00:00:00:00:00:00, l4proto: 6, src4: /150.171.27.11, dst4: /10.132.244.158, srcPort: 443, dstPort: 51220, oif: 107, ethDstMac: 74:d8:3e:de:0d:d2, ethSrcMac: 9e:06:80:77:15:23, ethProto: 2048, pmtu: 1500, src46: /150.171.27.11, dst46: /10.139.141.71, srcPort: 443, dstPort: 51220, lastUsed: 0): android.system.ErrnoException: nativeWriteToMapEntry failed: E2BIG (Argument list too long)
+12-20 23:22:50.216 I/android.hardware.thermal-service.mediatek( 1390): getTemperaturesWithType TemperatureType: 3
+12-20 23:22:50.216 W/android.hardware.thermal-service.mediatek( 1390): i=0 tz_data[i].tz_idx[0]=10
+12-20 23:22:50.216 W/android.hardware.thermal-service.mediatek( 1390): i=1 tz_data[i].tz_idx[0]=10
+12-20 23:22:50.216 W/android.hardware.thermal-service.mediatek( 1390): i=2 tz_data[i].tz_idx[0]=7
+12-20 23:22:50.216 W/android.hardware.thermal-service.mediatek( 1390): i=3 tz_data[i].tz_idx[0]=56
+12-20 23:22:50.216 I/android.hardware.thermal-service.mediatek( 1390): fill_temperatures filterType1 name: SKIN type: SKIN throttlingStatus: NONE value: 37.482 ret_temps size 0
+12-20 23:22:50.216 W/android.hardware.thermal-service.mediatek( 1390): i=4 tz_data[i].tz_idx[0]=0
+12-20 23:22:50.216 W/android.hardware.thermal-service.mediatek( 1390): i=5 tz_data[i].tz_idx[0]=51
+12-20 23:22:50.216 W/android.hardware.thermal-service.mediatek( 1390): i=6 tz_data[i].tz_idx[0]=-1
+12-20 23:22:50.216 W/android.hardware.thermal-service.mediatek( 1390): i=7 tz_data[i].tz_idx[0]=-1
+12-20 23:22:50.216 W/android.hardware.thermal-service.mediatek( 1390): i=8 tz_data[i].tz_idx[0]=-1
+12-20 23:22:50.216 W/android.hardware.thermal-service.mediatek( 1390): i=9 tz_data[i].tz_idx[0]=10
+12-20 23:22:50.216 W/android.hardware.thermal-service.mediatek( 1390): i=10 tz_data[i].tz_idx[0]=10
+12-20 23:22:50.216 W/android.hardware.thermal-service.mediatek( 1390): i=11 tz_data[i].tz_idx[0]=-1
+12-20 23:22:50.216 W/android.hardware.thermal-service.mediatek( 1390): i=12 tz_data[i].tz_idx[0]=-1
+12-20 23:22:50.216 W/android.hardware.thermal-service.mediatek( 1390): i=13 tz_data[i].tz_idx[0]=10
+12-20 23:22:50.346 I/FontLog (17188): (REDACTED) Received query %s, URI %s
+12-20 23:22:50.347 I/FontLog (17188): (REDACTED) Query [%s] resolved to %s
+12-20 23:22:50.349 I/FontLog (17188): (REDACTED) Fetch %s end status %s
+12-20 23:22:50.351 I/FontLog (17188): (REDACTED) Pulling font file for id = %d, cache size = %d
+12-20 23:22:50.353 I/FontLog (17188): (REDACTED) Pulling font file for id = %d, cache size = %d
+12-20 23:22:50.371 W/dataInfoSend( 2969): type=1400 audit(0.0:865312244): avc:  denied  { bpf } for  capability=39  scontext=u:r:bpfloader:s0 tcontext=u:r:bpfloader:s0 tclass=capability2 permissive=0
+12-20 23:22:50.371 W/dataInfoSend( 2969): type=1400 audit(0.0:865312245): avc:  denied  { bpf } for  capability=39  scontext=u:r:bpfloader:s0 tcontext=u:r:bpfloader:s0 tclass=capability2 permissive=0
+12-20 23:22:50.371 W/dataInfoSend( 2969): type=1400 audit(0.0:865312246): avc:  denied  { bpf } for  capability=39  scontext=u:r:bpfloader:s0 tcontext=u:r:bpfloader:s0 tclass=capability2 permissive=0
+12-20 23:22:50.371 W/dataInfoSend( 2969): type=1400 audit(0.0:865312247): avc:  denied  { bpf } for  capability=39  scontext=u:r:bpfloader:s0 tcontext=u:r:bpfloader:s0 tclass=capability2 permissive=0
+12-20 23:22:50.371 W/dataInfoSend( 2969): type=1400 audit(0.0:865312248): avc:  denied  { bpf } for  capability=39  scontext=u:r:bpfloader:s0 tcontext=u:r:bpfloader:s0 tclass=capability2 permissive=0
+12-20 23:22:50.111 W/audit   (11902): audit_lost=863823301 audit_rate_limit=5 audit_backlog_limit=64
+12-20 23:22:50.111 E/audit   (11902): rate limit exceeded
+12-20 23:22:50.384 E/Tethering( 2583): [BpfCoordinator] ERROR Could not insert entry (iif: 107, dstMac: 9e:06:80:77:15:23, l4proto: 6, src4: /10.139.141.71, dst4: /150.171.27.11, srcPort: 52312, dstPort: 443, oif: 15, ethDstMac: 00:00:00:00:00:00, ethSrcMac: 00:00:00:00:00:00, ethProto: 2048, pmtu: 1500, src46: /10.132.244.158, dst46: /150.171.27.11, srcPort: 52312, dstPort: 443, lastUsed: 0): android.system.ErrnoException: nativeWriteToMapEntry failed: E2BIG (Argument list too long)
+12-20 23:22:50.385 E/Tethering( 2583): [BpfCoordinator] ERROR Could not insert entry (iif: 15, dstMac: 00:00:00:00:00:00, l4proto: 6, src4: /150.171.27.11, dst4: /10.132.244.158, srcPort: 443, dstPort: 52312, oif: 107, ethDstMac: 74:d8:3e:de:0d:d2, ethSrcMac: 9e:06:80:77:15:23, ethProto: 2048, pmtu: 1500, src46: /150.171.27.11, dst46: /10.139.141.71, srcPort: 443, dstPort: 52312, lastUsed: 0): android.system.ErrnoException: nativeWriteToMapEntry failed: E2BIG (Argument list too long)
+12-20 23:22:50.119 I/[wlan][28338]qmFlushTimeoutReorderBubble(28338): (QM INFO) QM:(Bub Timeout) 0:0 Bub(1)[1268]{1268,1331} -> Bub(0)[1268]{1275,1338}
+12-20 23:22:50.393 I/AS.AudioService( 1976): getMode, get current owner's mode
+12-20 23:22:50.393 I/AS.AudioService( 1976): getMode, currentModeHandler is null
+12-20 23:22:50.410 I/SurfaceFlinger( 1430): setDesiredDisplayModeSpecs: calling_process=system_server
+12-20 23:22:50.411 I/SurfaceFlinger( 1430): setDesiredDisplayModeSpecs: policy={defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 120.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 120.00 Hz]} idleScreenConfig=nullptr}
+12-20 23:22:50.412 I/RefreshRateSelector( 1430): Display 4627039422300187648 policy changed
+12-20 23:22:50.412 I/RefreshRateSelector( 1430): Previous: {defaultModeId=1, allowGroupSwitching=false, primaryRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 90.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 90.00 Hz]} idleScreenConfig=nullptr}
+12-20 23:22:50.412 I/RefreshRateSelector( 1430): Current:  DisplayManagerPolicy{defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 120.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 120.00 Hz]} idleScreenConfig=nullptr}
+12-20 23:22:50.412 I/RefreshRateSelector( 1430): 1 mode changes were performed under the previous policy
+12-20 23:22:50.412 E/SurfaceFlinger( 1430): MtkDuration override mode is disabled
+12-20 23:22:50.412 I/PowerHalWrapper( 1430): updateFps(): 120
+12-20 23:22:50.420 I/hwcomposer( 1360): [HWCDisplay] (0) setActiveConfigWithConstraints config:0  
+12-20 23:22:50.420 I/hwcomposer( 1360): [HWCDisplay] setActiveConfigWithConstraints(), now 445223557304228, diff 139384, estimated_applied_time 11111111 queued_size:0  
+12-20 23:22:50.159 I/        ( 1740): [DISP]mtk_drm_crtc_mode_check++ from 1 to 0
+12-20 23:22:50.159 I/        ( 1740): [DISP]mtk_crtc_disp_mode_switch_begin++ from 1 to 0
+12-20 23:22:50.159 I/        ( 1740): [DISP]mtk_crtc_disp_mode_switch_begin++ from 90 to 120
+12-20 23:22:50.159 I/[DISP][fps]( 1740): drm_invoke_fps_chg_callbacks,new_fps =120
+12-20 23:22:50.159 I/        (  253): [DISP]mtk_drm_mode_switch_thread++
+12-20 23:22:50.160 I/        ( 1740): [DISP]mtk_crtc_disp_mode_switch_begin--
+12-20 23:22:50.160 I/        (  253): [DISP]mtk_drm_mode_switch_thread--
+12-20 23:22:50.430 I/PowerHalWrapper( 1430): updateFps(): 120
+12-20 23:22:50.431 I/PowerHalWrapper( 1430): mEnableMultiDisplayMode enable=0 fps=120
+12-20 23:22:50.431 I/mtkpower_client( 1430): PowerHal_Wrap_EnableMultiDisplayMode, enable:0 fps:120 CurMultiDisplayMode:-1
+12-20 23:22:50.431 I/DisplayDeviceRepository( 1976): Display device changed render timings: "Built-in Screen", renderFrameRate=120.00001, presentationDeadlineNanos=13300000, appVsyncOffsetNanos=1099999, frameRateOverrides=[]
+12-20 23:22:50.432 I/hwcomposer( 1360): [HWCDisplay] updateAppliedConfigState: applied config complete[idx:19424, config:0]  
+12-20 23:22:50.433 I/PowerHalWrapper( 1430): updateFps(): 120
+12-20 23:22:50.577 I/SurfaceFlinger( 1430): setDesiredDisplayModeSpecs: calling_process=system_server
+12-20 23:22:50.578 I/SurfaceFlinger( 1430): setDesiredDisplayModeSpecs: policy={defaultModeId=1, allowGroupSwitching=false, primaryRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 90.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 90.00 Hz]} idleScreenConfig=nullptr}
+12-20 23:22:50.578 I/RefreshRateSelector( 1430): Display 4627039422300187648 policy changed
+12-20 23:22:50.578 I/RefreshRateSelector( 1430): Previous: {defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 120.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 120.00 Hz]} idleScreenConfig=nullptr}
+12-20 23:22:50.578 I/RefreshRateSelector( 1430): Current:  DisplayManagerPolicy{defaultModeId=1, allowGroupSwitching=false, primaryRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 90.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.10 Hz], render=[0.00 Hz, 90.00 Hz]} idleScreenConfig=nullptr}
+12-20 23:22:50.578 I/RefreshRateSelector( 1430): 1 mode changes were performed under the previous policy
+12-20 23:22:50.579 E/SurfaceFlinger( 1430): MtkDuration override mode is disabled
+12-20 23:22:50.579 I/PowerHalWrapper( 1430): updateFps(): 90
+12-20 23:22:50.583 I/SurfaceFlinger( 1430): onHandleDestroyed: layerId=165220, name=fb50ef1 Splash Screen com.nijoush.app#165220
+12-20 23:22:50.583 I/SurfaceFlinger( 1430): onHandleDestroyed: layerId=165221, name=Splash Screen com.nijoush.app#165221
+12-20 23:22:50.583 I/SurfaceFlinger( 1430): onHandleDestroyed: layerId=165232, name=Surface(name=fb50ef1 Splash Screen com.nijoush.app)/@0xbdfb243 - animation-leash of window_animation#165232
+12-20 23:22:50.583 I/hwcomposer( 1360): [HWCDisplay] (0) setActiveConfigWithConstraints config:1  
+12-20 23:22:50.583 I/hwcomposer( 1360): [HWCDisplay] setActiveConfigWithConstraints(), now 445223720579613, diff 108615, estimated_applied_time 8333333 queued_size:0  
+12-20 23:22:50.323 I/        ( 1740): [DISP]mtk_drm_crtc_mode_check++ from 0 to 1
+12-20 23:22:50.323 I/        ( 1740): [DISP]mtk_crtc_disp_mode_switch_begin++ from 0 to 1
+12-20 23:22:50.323 I/        ( 1740): [DISP]mtk_crtc_disp_mode_switch_begin++ from 120 to 90
+12-20 23:22:50.323 I/[DISP][fps]( 1740): drm_invoke_fps_chg_callbacks,new_fps =90
+12-20 23:22:50.324 I/        (  253): [DISP]mtk_drm_mode_switch_thread++
+12-20 23:22:50.324 I/        ( 1740): [DISP]mtk_crtc_disp_mode_switch_begin--
+12-20 23:22:50.324 I/        (  253): [DISP]mtk_drm_mode_switch_thread--
+12-20 23:22:50.591 I/PowerHalWrapper( 1430): updateFps(): 90
+12-20 23:22:50.591 I/PowerHalWrapper( 1430): mEnableMultiDisplayMode enable=0 fps=90
+12-20 23:22:50.591 I/mtkpower_client( 1430): PowerHal_Wrap_EnableMultiDisplayMode, enable:0 fps:90 CurMultiDisplayMode:-1
+12-20 23:22:50.592 I/DisplayDeviceRepository( 1976): Display device changed render timings: "Built-in Screen", renderFrameRate=90.0, presentationDeadlineNanos=14100000, appVsyncOffsetNanos=5633333, frameRateOverrides=[]
+12-20 23:22:50.593 I/PowerHalWrapper( 1430): updateFps(): 90
+12-20 23:22:50.596 I/hwcomposer( 1360): [HWCDisplay] updateAppliedConfigState: applied config complete[idx:19425, config:1]  
+12-20 23:22:50.685 I/adbd    (14251): adbd service requested 'shell,v2,TERM=dumb:export ANDROID_LOG_TAGS="''"; exec logcat '-d' '-t' '600' '-v' 'time''
+12-20 23:22:50.696 I/libPerfCtl( 1387): xgfGetFPS pid:2413 fps:-1
+12-20 23:22:50.696 I/libPerfCtl( 1387): xgfGetFPS pid:12001 fps:-1
