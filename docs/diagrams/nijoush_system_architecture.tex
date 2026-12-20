@@ -1,0 +1,114 @@
+% !TEX program = xelatex
+\documentclass[border=12pt]{standalone}
+\usepackage{fontspec}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+
+\newfontfamily\rreg[Path=fonts/,Extension=.ttf,Ligatures=TeX]{rethink_sans_regular}
+\newfontfamily\rsb[Path=fonts/,Extension=.ttf]{rethink_sans_semibold}
+\newfontfamily\rbd[Path=fonts/,Extension=.ttf]{rethink_sans_bold}
+
+\definecolor{ink}{HTML}{0D0F12}
+\definecolor{slate}{HTML}{4E545C}
+\definecolor{hair}{HTML}{D5D9DF}
+\definecolor{bronze}{HTML}{B28B6A}
+\definecolor{bronzefill}{HTML}{F6F1EC}
+\definecolor{bronzetext}{HTML}{6B4E35}
+\definecolor{peri}{HTML}{AAB9DD}
+\definecolor{perifill}{HTML}{F1F4FA}
+\definecolor{peritext}{HTML}{3B4D75}
+\definecolor{mint}{HTML}{9ACAC6}
+\definecolor{mintfill}{HTML}{EDF6F5}
+\definecolor{minttext}{HTML}{2B5C58}
+\definecolor{paper}{HTML}{FFFFFF}
+
+\color{ink}
+\pagecolor{paper}
+
+\tikzset{
+  every node/.style={font=\rsb\fontsize{10.5}{12}\selectfont, inner sep=0pt},
+  flow/.style={
+    draw=ink, line width=0.75pt, rounded corners=4pt,
+    -{Stealth[length=2.1mm,width=1.6mm]}
+  },
+  band/.style={line width=0.9pt, rounded corners=6pt},
+  chip/.style={
+    line width=0.8pt, rounded corners=5pt, align=center,
+    inner sep=8pt, fill=paper, minimum height=1.16cm
+  },
+  tag/.style={font=\rsb\fontsize{8}{10}\selectfont, anchor=west, inner sep=0pt},
+  lbl/.style={
+    font=\rreg\fontsize{7.2}{9}\selectfont, text=slate,
+    fill=paper, inner sep=1.5pt
+  }
+}
+
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+
+% ----- title -----
+\node[anchor=center] at (15.15,15.55) {%
+  {\rbd\fontsize{15}{18}\selectfont\addfontfeature{LetterSpace=10} NIJOUSH}};
+\node[anchor=center] at (15.15,14.92) {%
+  {\rsb\fontsize{8.5}{10}\selectfont\addfontfeature{LetterSpace=6}\color{slate} SYSTEM ARCHITECTURE}};
+
+% ----- 01 UI -----
+\draw[band, draw=peri, fill=perifill] (2.85,12.42) rectangle (27.45,14.28);
+\node[tag, text=peritext] at (0.28,13.35) {UI};
+
+\node[chip, draw=peri, text=peritext, text width=5.15cm] at (6.00,13.35) {PatientHubScreen};
+\node[chip, draw=peri, text=peritext, text width=5.15cm] at (12.10,13.35) {IntakeScreen};
+\node[chip, draw=peri, text=peritext, text width=5.15cm] at (18.20,13.35) {DoctorVoiceModeScreen};
+\node[chip, draw=peri, text=peritext, text width=5.15cm] at (24.30,13.35) {HandoverScreen};
+
+\draw[flow] (15.15,12.42) -- (15.15,11.78);
+
+% ----- 02 GUARD -----
+\draw[band, draw=bronze, fill=bronzefill] (2.85,9.52) rectangle (27.45,11.78);
+\node[tag, text=bronzetext] at (0.28,10.65) {GUARD};
+
+\node[chip, draw=bronze, text=bronzetext, text width=6.85cm] at (6.92,10.65) {NijoushVoiceOrchestrator};
+\node[chip, draw=bronze, text=bronzetext, text width=6.85cm] at (15.15,10.65) {GuardrailSupervisor};
+\node[chip, draw=bronze, text=bronzetext, text width=6.85cm] at (23.38,10.65) {NijoushToolRegistry};
+
+\draw[flow] (15.15,9.52) -- (15.15,8.88);
+\node[lbl, anchor=west] at (15.32,9.20) {Zero-PHI};
+
+% ----- 03 AI -----
+\draw[band, draw=mint, fill=mintfill] (2.85,5.55) rectangle (27.45,8.88);
+\node[tag, text=minttext] at (0.28,7.20) {AI};
+
+\node[chip, draw=mint, text=minttext, text width=23.15cm, minimum height=0.92cm] (contract) at (15.15,8.15) {NijoushIntentModel};
+
+\node[chip, draw=mint, text=minttext, text width=10.85cm] (off) at (9.05,6.55) {LiteRtLmEngineManager};
+\node[chip, draw=mint, text=minttext, text width=10.85cm] (onl) at (21.25,6.55) {VertexAiExpressClient};
+
+\draw[flow] (contract.south -| off.north) -- (off.north);
+\draw[flow] (contract.south -| onl.north) -- (onl.north);
+
+\draw[flow] (15.15,5.55) -- (15.15,4.92);
+\node[lbl, anchor=west] at (15.32,5.23) {Local};
+
+% ----- 04 CORE -----
+\draw[band, draw=ink, fill=paper, line width=1.05pt] (2.85,2.72) rectangle (27.45,4.92);
+\node[tag, text=ink] at (0.28,3.82) {CORE};
+
+\node[chip, draw=ink, text=ink, text width=6.55cm] (pre) at (6.92,3.82) {ImageSanitizer};
+\node[chip, draw=ink, text=ink, text width=6.55cm] (match) at (15.15,3.82) {MathematicalDrugMatcher};
+\node[chip, draw=ink, text=ink, text width=6.55cm] (eng) at (23.38,3.82) {ClinicalVerificationEngine};
+
+\draw[flow] (pre.east) -- (match.west);
+\draw[flow] (match.east) -- (eng.west);
+
+\draw[flow] (15.15,2.72) -- (15.15,2.10);
+
+% ----- 05 DATA -----
+\draw[band, draw=mint, fill=mintfill] (2.85,0.55) rectangle (27.45,2.10);
+\node[tag, text=minttext] at (0.28,1.32) {DATA};
+
+\node[chip, draw=mint, text=minttext, text width=6.85cm] at (6.92,1.32) {nijoush\_drugs.db};
+\node[chip, draw=mint, text=minttext, text width=6.85cm] at (15.15,1.32) {patients.db};
+\node[chip, draw=peri, text=peritext, text width=6.85cm] at (23.38,1.32) {PDF · QR · TTS};
+
+\end{tikzpicture}
+\end{document}
