@@ -1,9 +1,14 @@
 # NIJOUSH .gitignore
-# Exclude raw downloaded datasets and large generated SQLite databases (>25 MB)
+# Exclude raw downloaded datasets and large generated SQLite databases (>50 MB).
+# GitHub rejects files over 100 MB. The uncompressed reference DB is 117 MB.
 data/raw/
 **/indian_medicine_data.csv
 *.db
+*.db.gz
 data/nijoush_india_drugs.db
+
+# The compressed on-device catalog is 34.8 MB and is required to build the app.
+!android/app/src/main/assets/nijoush_drugs.db.gz
 
 # Explicitly keep compact offline demo database (<5 MB)
 !data/curated/demo_subset.db
@@ -31,6 +36,14 @@ env/
 *.pem
 *.key
 *service-account*.json
+*.jks
+*.keystore
+keystore.properties
+android/keystore.properties
+
+# Release binaries are produced locally and reported by path. They are too large for Git.
+*.apk
+*.aab
 
 # Android / Gradle build outputs
 android/.gradle/
@@ -45,3 +58,12 @@ android/local.properties
 Thumbs.db
 *.swp
 *.swo
+.idea/
+*.iml
+*.log
+*.hprof
+
+# Scratch images dropped at the repo root. They are not product assets.
+/Clinical_care_card_vector_illust*.png
+/Medicine_blister_and_prescriptio*.png
+/Stethoscope_soundwave_vector_icon_*.png
