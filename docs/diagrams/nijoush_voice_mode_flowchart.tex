@@ -1,0 +1,208 @@
+% !TEX program = xelatex
+\documentclass[border=12pt]{standalone}
+\usepackage{fontspec}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,fit,positioning,shapes.geometric}
+
+\newfontfamily\rreg[Path=fonts/,Extension=.ttf,Ligatures=TeX]{rethink_sans_regular}
+\newfontfamily\rsb[Path=fonts/,Extension=.ttf]{rethink_sans_semibold}
+\newfontfamily\rbd[Path=fonts/,Extension=.ttf]{rethink_sans_bold}
+
+\definecolor{ink}{HTML}{0D0F12}
+\definecolor{slate}{HTML}{4E545C}
+\definecolor{hair}{HTML}{D5D9DF}
+\definecolor{bronze}{HTML}{B28B6A}
+\definecolor{bronzefill}{HTML}{F6F1EC}
+\definecolor{bronzetext}{HTML}{6B4E35}
+\definecolor{peri}{HTML}{AAB9DD}
+\definecolor{perifill}{HTML}{F1F4FA}
+\definecolor{peritext}{HTML}{3B4D75}
+\definecolor{mint}{HTML}{9ACAC6}
+\definecolor{mintfill}{HTML}{EDF6F5}
+\definecolor{minttext}{HTML}{2B5C58}
+\definecolor{paper}{HTML}{FFFFFF}
+
+\color{ink}
+\pagecolor{paper}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+\tikzset{
+  every node/.style={font=\rsb\fontsize{9}{11}\selectfont, text=ink},
+  line/.style={draw=ink, line width=0.72pt, rounded corners=4pt},
+  flow/.style={line, -{Stealth[length=2.05mm,width=1.55mm]}},
+  term/.style={
+    draw=ink, fill=paper, line width=0.95pt, rounded corners=12pt,
+    align=center, inner sep=7pt, minimum height=0.78cm, text width=6.4cm
+  },
+  termend/.style={term, draw=mint, fill=mintfill, text=minttext},
+  proc/.style={
+    draw=ink, fill=paper, line width=0.8pt, rounded corners=5pt,
+    align=center, inner sep=7pt, minimum height=0.78cm, text width=6.6cm
+  },
+  bronzeproc/.style={proc, draw=bronze, fill=bronzefill, text=bronzetext},
+  mintproc/.style={proc, draw=mint, fill=mintfill, text=minttext},
+  periproc/.style={proc, draw=peri, fill=perifill, text=peritext},
+  side/.style={
+    draw=ink, fill=paper, line width=0.75pt, rounded corners=5pt,
+    align=center, inner sep=6pt, minimum height=0.68cm, text width=3.15cm
+  },
+  sideperi/.style={side, draw=peri, fill=perifill, text=peritext},
+  sidebronze/.style={side, draw=bronze, fill=bronzefill, text=bronzetext},
+  decide/.style={
+    diamond, draw=peri, fill=perifill, line width=0.85pt,
+    align=center, inner sep=1pt, aspect=2.6,
+    minimum width=4.15cm, minimum height=1.28cm,
+    font=\rsb\fontsize{8}{10}\selectfont, text=peritext
+  },
+  decidebronze/.style={decide, draw=bronze, fill=bronzefill, text=bronzetext},
+  elab/.style={
+    font=\rreg\fontsize{6.6}{8}\selectfont, text=slate,
+    fill=paper, inner sep=1.3pt
+  },
+  chk/.style={
+    draw=mint, fill=paper, line width=0.65pt, rounded corners=4pt,
+    align=center, inner sep=5pt, text width=5.15cm, minimum height=0.64cm,
+    font=\rreg\fontsize{7}{8.6}\selectfont, text=ink
+  }
+}
+
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+
+\node[anchor=center, inner sep=0pt] (title) at (0,0) {%
+  {\rbd\fontsize{13}{16}\selectfont\addfontfeature{LetterSpace=7} DOCTOR VOICE MODE}};
+
+\node[term, below=0.42cm of title] (start) {Doctor Mode};
+\node[proc, below=0.40cm of start] (base) {runBaselineIntakeAudit};
+\draw[flow] (start.south) -- (base.north);
+
+\node[proc, below=0.40cm of base] (speak) {Doctor speaks};
+\draw[flow] (base.south) -- (speak.north);
+
+\node[bronzeproc, below=0.40cm of speak] (guard) {GuardrailSupervisor};
+\draw[flow] (speak.south) -- (guard.north);
+
+\node[decide, below=0.62cm of guard] (mode) {Engine?};
+\draw[flow] (guard.south) -- (mode.north);
+
+\node[sideperi, anchor=east] (offbox) at ($(mode.west)+(-0.72,0)$) {Gemma};
+\node[sideperi, anchor=west] (onbox) at ($(mode.east)+(0.72,0)$) {Vertex};
+\draw[flow] (mode.west) -- (offbox.east);
+\draw[flow] (mode.east) -- (onbox.west);
+\node[elab, anchor=south] at ($(mode.west)!0.5!(offbox.east)+(0,0.08)$) {Offline};
+\node[elab, anchor=south] at ($(mode.east)!0.5!(onbox.west)+(0,0.08)$) {Online};
+
+\node[proc, below=1.15cm of mode] (turn) {StructuredDoctorTurn};
+\coordinate (merge) at ($(turn.north)+(0,0.40)$);
+\draw[line] (offbox.south) -- (offbox.south |- merge) -- (merge);
+\draw[line] (onbox.south) -- (onbox.south |- merge) -- (merge);
+\draw[flow] (merge) -- (turn.north);
+
+\node[proc, below=0.40cm of turn] (match) {MathematicalDrugMatcher};
+\draw[flow] (turn.south) -- (match.north);
+
+\node[decide, below=0.58cm of match] (gate) {Match?};
+\draw[flow] (match.south) -- (gate.north);
+
+\node[side, anchor=east] (reject) at ($(gate.west)+(-0.72,0)$) {Repeat};
+\node[sideperi, anchor=west] (verify) at ($(gate.east)+(0.72,0)$) {Top 3};
+\draw[flow] (gate.west) -- (reject.east);
+\draw[flow] (gate.east) -- (verify.west);
+\node[elab, anchor=south] at ($(gate.west)!0.5!(reject.east)+(0,0.08)$) {Below 0.70};
+\node[elab, anchor=south] at ($(gate.east)!0.5!(verify.west)+(0,0.08)$) {0.70--0.89};
+
+\coordinate (etop) at ($(gate.south)+(0,-1.15)$);
+\node[
+  anchor=north, fill=mintfill, rounded corners=3pt,
+  inner sep=5pt, text width=11.05cm, align=center, text=minttext
+] (ehead) at (etop) {ClinicalVerificationEngine};
+\node[chk, anchor=north west] (k1) at ($(ehead.south west)+(0.02,-0.14)$) {1\quad Allergy \& Class Cross-Reactivity};
+\node[chk, anchor=north west] (k2) at ($(k1.north east)+(0.16,0)$) {2\quad Salt \& mcg-to-mg Unit Math};
+\node[chk, anchor=north west] (k3) at ($(k1.south west)+(0,-0.10)$) {3\quad Duplicates, Swaps \& FDC Splits};
+\node[chk, anchor=north west] (k4) at ($(k3.north east)+(0.16,0)$) {4\quad Tier-1 Drug Interactions};
+\node[chk, anchor=north west] (k5) at ($(k3.south west)+(0,-0.10)$) {5\quad Organ \& Pregnancy Safety};
+\node[chk, anchor=north west] (k6) at ($(k5.north east)+(0.16,0)$) {6\quad NABH Completeness \& CDSCO Bans};
+\node[chk, anchor=north west] (k7) at ($(k5.south west)+(0,-0.10)$) {7\quad STOPP/START v3 Geriatric};
+\node[chk, anchor=north west] (k8) at ($(k7.north east)+(0.16,0)$) {8\quad Drug-Food \& Timing Guidance};
+\node[
+  draw=ink, fill=none, line width=0.9pt, rounded corners=6pt,
+  dash pattern=on 2.2pt off 1.5pt, inner sep=7pt,
+  fit=(ehead)(k1)(k8)
+] (engine) {};
+
+\draw[flow] (gate.south) -- (engine.north);
+\coordinate (okjoin) at ($(engine.north)+(0,0.30)$);
+\draw[line] (verify.south) -- (verify.south |- okjoin) -- (okjoin);
+\node[elab, anchor=east] at ($(okjoin)+(-0.14,0)$) {0.90+};
+\node[elab, anchor=south] at ($(verify.south |- okjoin)!0.5!(okjoin)+(0,0.10)$) {Confirmed};
+
+\node[decidebronze, below=0.62cm of engine] (hazard) {Hazard?};
+\draw[flow] (engine.south) -- (hazard.north);
+
+\node[side, anchor=east] (swap) at ($(hazard.west)+(-0.72,0)$) {Swap};
+\node[sidebronze, anchor=west] (alert) at ($(hazard.east)+(0.72,0)$) {Blocked};
+\draw[flow] (hazard.west) -- (swap.east);
+\draw[flow] (hazard.east) -- (alert.west);
+\node[elab, anchor=south] at ($(hazard.east)!0.5!(alert.west)+(0,0.08)$) {Yes};
+
+\node[decide, below=1.20cm of hazard] (freq) {Schedule?};
+\draw[flow] (hazard.south) -- (freq.north);
+\node[elab, anchor=west] at ($(hazard.south)!0.22!(freq.north)+(0.18,0)$) {Clear};
+\coordinate (swapjoin) at ($(freq.north)+(0,0.36)$);
+\draw[line] (swap.south) -- (swap.south |- swapjoin) -- (swapjoin);
+
+\node[sideperi, anchor=east] (askdose) at ($(freq.west)+(-0.72,0)$) {Set dose};
+\draw[flow] (freq.west) -- (askdose.east);
+\node[elab, anchor=south] at ($(freq.west)!0.5!(askdose.east)+(0,0.08)$) {Missing};
+
+\node[mintproc, below=0.52cm of freq] (draft) {Live draft};
+\draw[flow] (freq.south) -- (draft.north);
+\node[elab, anchor=west] at ($(freq.south)!0.5!(draft.north)+(0.16,0)$) {Set};
+
+\coordinate (rgutter) at ($(alert.east)+(0.95,0)$);
+\coordinate (alertdrop) at ($(alert.south)+(0,-0.26)$);
+\coordinate (alertcorner) at (alertdrop -| rgutter);
+\coordinate (draftentry) at (rgutter |- draft.east);
+\draw[flow] (alert.south) -- (alertdrop) -- (alertcorner) -- (draftentry) -- (draft.east);
+\node[elab, anchor=south east] at ($(draftentry)+(-0.12,0.12)$) {Redraft};
+
+\node[decide, below=0.58cm of draft] (approve) {Approve?};
+\draw[flow] (draft.south) -- (approve.north);
+
+\node[side, anchor=east] (more) at ($(approve.west)+(-0.72,0)$) {Not yet};
+\draw[flow] (approve.west) -- (more.east);
+\node[elab, anchor=south] at ($(approve.west)!0.5!(more.east)+(0,0.08)$) {No};
+
+\node[proc, below=0.52cm of approve] (audit) {runFinalAudit};
+\draw[flow] (approve.south) -- (audit.north);
+\node[elab, anchor=west] at ($(approve.south)!0.5!(audit.north)+(0.16,0)$) {Yes};
+
+\node[decidebronze, below=0.62cm of audit] (block) {Home meds?};
+\draw[flow] (audit.south) -- (block.north);
+
+\node[sidebronze, anchor=west] (resolve) at ($(block.east)+(0.72,0)$) {Resolve};
+\draw[flow] (block.east) -- (resolve.west);
+\node[elab, anchor=south] at ($(block.east)!0.5!(resolve.west)+(0,0.08)$) {Open};
+\coordinate (reaudit) at ($(resolve.east)+(0.55,0)$);
+\draw[flow] (resolve.east) -- (reaudit) -- (reaudit |- audit.east) -- (audit.east);
+\node[elab, anchor=south] at ($(reaudit |- audit.east)!0.5!(audit.east)+(0,0.12)$) {Re-audit};
+
+\node[periproc, below=0.58cm of block] (sheet) {Final confirmation};
+\draw[flow] (block.south) -- (sheet.north);
+\node[elab, anchor=west] at ($(block.south)!0.5!(sheet.north)+(0.16,0)$) {Clear};
+
+\node[mintproc, below=0.40cm of sheet] (save) {Confirm \& Save};
+\draw[flow] (sheet.south) -- (save.north);
+
+\node[termend, below=0.40cm of save] (finish) {Handover};
+\draw[flow] (save.south) -- (finish.north);
+
+\coordinate (lrail) at ($(offbox.west)+(-0.95,0)$);
+\draw[flow] (more.west) -- (more.west -| lrail) -- (lrail |- speak.west) -- (speak.west);
+\draw[line] (reject.west) -- (reject.west -| lrail);
+\draw[line] (askdose.west) -- (askdose.west -| lrail);
+\node[elab, anchor=south east] at ($(lrail |- speak.west)+(-0.08,0.12)$) {Again};
+
+\end{tikzpicture}
+\end{document}
